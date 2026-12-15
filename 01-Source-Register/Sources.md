@@ -12,6 +12,8 @@ Qualified means authenticated and suitable for analysis within the stated bounda
 
 Chaosium, Basic Roleplaying. [SRD legal introduction](https://brp.chaosium.com/using-the-brp-srd/) identifies BRPSRD1.0 under BRP Open Game License 1.0. [ORC notice](https://www.chaosium.com/orclicense) does not establish that this is the requested ORC reference. Accessible leads only. The ORC page identifies Basic Roleplaying: Universal Game Engine, © 2024 Chaosium Inc., Jason Durall and Steve Perrin, with attribution and trademark exclusions. That notice does not authenticate an ORC SRD file. Obtain title page and matching ORC notice before assigning edition, date, owner, licensed mechanics, reserved material, credits or redistribution rights.
 
+The [download](https://www.chaosium.com/brp-current-srd-download/) returned the 23-page April 2020 OGL document (p2, SHA-256 7a019c8afe81ffb43eb6e1f198234c1e7c595d101835ecd448aed6f4de32da88). Excluded.
+
 ## T02 · Publisher confirmed, file pending
 
 [Mythras Imperative (PDF)](https://thedesignmechanism.com/mythras-imperative/), The Design Mechanism. SKU TDMORC002-PDF. Accessible product description confirms ORC d100 rules. Verify actual SRD file, edition, date, rights holder, attribution and reserved content before relying on ORC redistribution. Exclude full Mythras and supplements.
@@ -23,6 +25,8 @@ Chaosium, Basic Roleplaying. [SRD legal introduction](https://brp.chaosium.com/u
 ## T05 · Scope fixed, rights review pending
 
 [Pathfinder Player Core](https://2e.aonprd.com/Sources.aspx?ID=216), Paizo Inc. © 2023, second edition Remaster, November 15 2023. Accessible Archives of Nethys source index labels Spring 2026 first printing errata 2/6/2026. Include only rules and entries explicitly credited to this book at that revision, including character options and play procedures. Exclude legacy text, linked other sources, GM Core and supplements. [License list](https://2e.aonprd.com/Licenses.aspx) includes book credits. Verify book ORC designation, attribution chain and reserved content before reuse. No site redistribution assumed.
+
+Analytical access confirmed for these Archives of Nethys Player Core chapter pages. Use chapter plus heading at https://2e.aonprd.com/Rules.aspx?ID= followed by the following ID. Ch 1–8 respectively 1995, 2074, 2098, 2134, 2142, 2143, 2221, 2263. Conditions Appendix 2455. Live pages can change. Separate catalogue entries and linked books outside this pass. Bibliographic comparisons only pending rights review.
 
 ## T07 · Qualified for research
 

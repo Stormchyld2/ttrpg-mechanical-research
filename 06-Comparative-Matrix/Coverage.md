@@ -1,46 +1,87 @@
-# Category-system coverage
+# Comparative coverage at Blackbox 491fd45dabf9ecd0da019fdeadd273aafadc5853
 
-U unassessed, P partial positive evidence, ? partial inquiry with insufficient direct evidence. M references resolve to 03. No source-wide absence claim. Adjacent evidence does not establish a subsystem. Each T06 judgment is Inferred except ? which is Undetermined. See 04 for Derived calculations.
+Read across by capability. L means authority hold. ? means insufficient comparative evidence, sometimes with an adjacent locator. Other entries are partial documented examples only (T06 P retains the pilot designation). The last column is inferred for the named capability across supported examples only. No absence or whole-category closure inferred. [Versions](../01-Source-Register/Sources.md) · [Exceptions](../10-Verification/Limitations.md) · [Audit](../07-Blackbox-Gap-Analysis/Audit.md).
 
-ID | Category | T01 | T02 | T04 | T05 | T06 | T07 | T08 | T13 | T06 M references | Scope
----|---|---|---|---|---|---|---|---|---|---|---
-C01 | Attributes and derived statistics | U | U | U | U | P | U | U | U | 11–18,98,113,295 | Two capacity models and direct harm
-C02 | Dice and core resolution | U | U | U | U | P | U | U | U | 45–50,344,356,358 | Pool and step forks
-C03 | Probability distribution | U | U | U | U | P | U | U | U | 2–6,45–46,70,154 | Derived distributions X44 and X150
-C04 | Difficulty and modifiers | U | U | U | U | P | U | U | U | 65–69,90,119,281,286 | Floors and dim-light conflict
-C05 | Degrees of outcome | U | U | U | U | P | U | U | U | 47–48,86,280 | Surplus and failure costs
-C06 | Opposed checks | U | U | U | U | P | U | U | U | 70,81,87,345 | Tie handling and passive defense
-C07 | Assisted checks | U | U | U | U | P | U | U | U | 69,132,328 | Helper limit and action timing
-C08 | Extended activities | U | U | U | U | P | U | U | U | 7,240,249,274 | Shifts and multi-interval progress, generic extended test undetermined
-C09 | Character creation | U | U | U | U | P | U | U | U | 9–12,20–22,357 | Creation sequence, sheet explicitly omitted
-C10 | Skills and competencies | U | U | U | U | P | U | U | U | 20–21,44,76–87 | Core list and contextual checks
-C11 | Occupations and backgrounds | U | U | U | U | P | U | U | U | 10,20–22 | Archetype gates only, occupation catalog undetermined
-C12 | Specializations | U | U | U | U | P | U | U | U | 22,91–116 | Optional and tiered exceptions
-C13 | Training and advancement | U | U | U | U | P | U | U | U | 38–43,150 | Teacher and qualifying use
-C14 | Personality and psychology | U | U | U | U | P | U | U | U | 23–28,43,296,302 | Traits and stress choices
-C15 | Relationships and reputation | U | U | U | U | P | U | U | U | 27–28,89 | PC ties supported, reputation track not located
-C16 | Character rewards | U | U | U | U | P | U | U | U | 24–28,38 | Session questions, stacking unclear
-C17 | Initiative and turn structure | U | U | U | U | P | U | U | U | 123–129,332 | Persistent, hidden and chase sequencing
-C18 | Action economy | U | U | U | U | P | U | U | U | 129–132,285,292 | Action costs conflict for entry
-C19 | Abstract conflict resolution | U | U | U | U | P | U | U | U | 77,79,280–287 | Net outcomes and declared alternatives
-C20 | Injury and health | U | U | U | U | P | U | U | U | 136,141–148,295,301 | Capacity, injury lookup and clocks
-C21 | Recovery and healing | U | U | U | U | P | U | U | U | 137–140,145–149,313 | Care, elapsed time and locks
-C22 | Conditions and status effects | U | U | U | U | P | U | U | U | 19,54–63,133–136,316 | Family penalties and panic
-C23 | Environmental hazards | U | U | U | U | P | U | U | U | 300,303–315 | Separate clocks and exceptions
-C24 | NPC and creature architecture | U | U | U | U | P | U | U | U | 71,128,140,162,165,319 | GM shortcuts and creature templates
-C25 | Investigation | U | U | U | U | P | U | U | U | 83,86,175–180,354 | Information gates, formal clue chain not located
-C26 | Social interaction | U | U | U | U | P | U | U | U | 86–90,188,346 | Resistance and PC authority exceptions
-C27 | Exploration and travel | U | U | U | U | P | U | U | U | 236–274 | Grid tasks and travel consequences
-C28 | Downtime | U | U | U | U | P | U | U | U | 39–43,268,272–274 | Rest and training, general downtime cycle undetermined
-C29 | Equipment and inventory | U | U | U | U | P | U | U | U | 29–34,72–75,294,343 | Load and durability
-C30 | Economics and trade | U | U | U | U | P | U | U | U | 150,341 | Compensation and event payment only, no pricing procedure located
-C31 | Crafting and construction | U | U | U | U | P | U | U | U | 74,82,271,328–329 | Repair detailed, creation costs undetermined
-C32 | Property and settlements | U | U | U | U | ? | U | U | U | 166,197,234,266 | Sites and stored items are adjacent evidence only
-C33 | Organizations and factions | U | U | U | U | ? | U | U | U | 89,339 | Temporary groups are adjacent evidence only
-C34 | World simulation | U | U | U | U | P | U | U | U | 242–243,341 | Weather process and event tables
-C35 | Resource management | U | U | U | U | P | U | U | U | 35–37,53,254,260–265 | Supply, WP and provisions
-C36 | Vehicles and abstract movement | U | U | U | U | P | U | U | U | 117–122,317–340 | Relative bands and transport
-C37 | Magic and supernatural systems | U | U | U | U | P | U | U | U | 150–235,347–350 | Seven disciplines, general spells and lookup conflict
-C38 | Psychic and special abilities | U | U | U | U | P | U | U | U | 107,180,349 | Telepathy as magic, separate psychic engine undetermined
-C39 | Species and nonhuman characters | U | U | U | U | P | U | U | U | 165,196,211,319 | Animal and raised profiles, playable ancestry rules not located
-C40 | Modularity and complexity settings | U | U | U | U | P | U | U | U | 17–19,33–34,68,91,356 | Multiple forks, compatibility partial
+T04 PDF page, T05 Player Core chapter and heading or topic, T06 extraction number, T07 Core HTML source line, T08 SRD Markdown line, T13 numbered section. K file number followed by dot and canonical line or range. Ranges with shortened last numbers stay in the same hundred or thousand.
+
+Capability | T01 | T02 | T04 | T05 | T06 | T07 | T08 | T13 | Blackbox | Comparative judgment
+---|---|---|---|---|---|---|---|---|---|---
+C01 Attributes and derived statistics | L | L | 5 six abilities | 2 Attribute Boosts & Flaws | P M11–18,98,113,295 Two capacity models and direct harm | 109 skill profile | 107 derived resistance | 2.1.3 ratings | K2.7–16 Base vs effective | Equivalent differentiation. Temporary changes need not rebuild trained skills or refill pools.
+C02 Dice and core resolution | L | L | 6 d20 vs DC | 8 Rolling Checks | P M45–50,344,356,358 Pool and step forks | 155–180 four dice | 45–53 highest | 2.3.5 target | K21.18–28 percentile | Equivalent uncertainty. Preserve direct percentage reading.
+C03 Probability distribution | L | L | 7 advantage | 8 Degree of Success | P M2–6,45–46,70,154 Derived distributions X44 and X150 | 155–180 centered | 45–53 pool | 2.3.6 success counts | K21.51–75 margins | Alternative curves. Matching binary odds loses tail outcomes. See audit.
+C04 Difficulty and modifiers | L | L | 7 disadvantage | 8 Bonuses | P M65–69,90,119,281,286 Floors and dim-light conflict | 2977 opposition | 406 position | 2.4 modifiers | K21.120–125 caps | Equivalent difficulty control. K4.324–326 distinguishes infeasible tasks from capped penalties.
+C05 Degrees of outcome | L | L | 16 critical hits | 8 Degree of Success | P M47–48,86,280 Surplus and failure costs | 3003–35 style | 503 complications | 2.3.7.4 price | K21.95–104 benefit | Alternative agency. INV-01 concerns choice within the award only.
+C06 Opposed checks | L | L | ?6 static DC | 8 Checks against DC | P M70,81,87,345 Tie handling and passive defense | 3235 defense | ?565 resistance | 2.3.7 compare | K21.65–95 ties | Equivalent opposition via different ties. Preserve status quo except explicit overrides.
+C07 Assisted checks | L | L | 182–83 Help | 8 Aid | P M69,132,328 Helper limit and action timing | 3948–54 best lead | 1876 stress | 2.6 augment | K21.145–154 two helpers | Equivalent support. Two +5 contributions bound gains before caps. See B04 for group distinction.
+C08 Extended activities | L | L | ?103 crafting time | ?8 Exploration and Downtime Activities | P M7,240,249,274 Shifts and multi-interval progress, generic extended test undetermined | 3310 challenge | 247 clocks | 5.2 scored | K21.24 progress | Equivalent accumulation in T08. Elapsed work alone cannot establish progress tracking. D06.
+C09 Character creation | L | L | 19–23 build | 1 Character Creation | P M9–12,20–22,357 Creation sequence, sheet explicitly omitted | 554 phases | 926 heritage | 3.1 during play | K3.29–85 allocation | Equivalent creation. Fixed allocation makes totals auditable at cost of advance choices.
+C10 Skills and competencies | L | L | 7 proficiency | 4 Improving Skills | P M20–21,44,76–87 Core list and contextual checks | 916 ladder | 80 ratings | 2.1 abilities | K22.15–17 skills | Equivalent competence. Keep distinct training and task-specific permissions.
+C11 Occupations and backgrounds | L | L | 83 background | 2 Ancestries & Backgrounds | P M10,20–22 Archetype gates only, occupation catalog undetermined | 634 concept | 926–66 background | 3.2 keywords | K17.15–45 occupation | Equivalent prior experience. Narrative scope needs more adjudication than named permissions.
+C12 Specializations | L | L | 87 feats | 4 Skill Feats | P M22,91–116 Optional and tiered exceptions | 965 stunts | 926–66 special ability | 2.1.1 breakout | K5.18–38 competency | Equivalent focus. Highest tier in K22 prevents repeated additive benefits.
+C13 Training and advancement | L | L | 23 levels | 1 Leveling Up | P M38–43,150 Teacher and qualifying use | 5438 milestones | 2212 train | 8.2 improvement | K0.12–17 marked growth | Alternative pacing. Practice time competes with other work. See cap calculation.
+C14 Personality and psychology | L | L | ?83 background | ?Appendix conditions | P M23–28,43,296,302 Traits and stress choices | 672 trouble | 210–28 trauma | 2.1.2 flaws | K20.12–15 stress | Equivalent pressure in T08. Highest band plus chosen response limits loss of control.
+C15 Relationships and reputation | L | L | ?184 Influence | ?2 backgrounds | P M27–28,89 PC ties supported, reputation track not located | 746–876 shared history | 831 factions | 6.4 contacts | K11.12–26 standing | Equivalent persistent relationship via T08. A single favorable response need not change standing.
+C16 Character rewards | L | L | 7–8 inspiration | 8 Hero Points | P M24–28,38 Session questions, stacking unclear | 1650 points | 875 XP | 8.1 XP | K0.12 scenario mark | Alternative reward timing. Mark gives a chance of growth rather than spendable success.
+C17 Initiative and turn structure | L | L | 13 initiative | 8 Tracking Initiative | P M123–129,332 Persistent, hidden and chase sequencing | 3595 skill | ?1746 engagement | ?2.5 tactics | K25.24–35 order | Equivalent order where explicit. B03 concerns nested procedure timing.
+C18 Action economy | L | L | 9–10 action reaction | 8 Reactions in Encounters | P M129–132,285,292 Action costs conflict for entry | 3622 full defense | ?305 action roll | ?2.3.1 framing | K25.12–21 budgets | Equivalent limited response in T04 and T05. VAL-01 covers opportunity cost.
+C19 Abstract conflict resolution | L | L | ?13 initiative | ?8 encounters | P M77,79,280–287 Net outcomes and declared alternatives | 3374 contests | 1882 group | 5.3 wagered | K21.24 extended tasks and K4.209–255 groups | Alternative compression. Group throughput creates B04 allocation question.
+C20 Injury and health | L | L | 16–18 HP | 8 Recovery Checks | P M136,141–148,295,301 Capacity, injury lookup and clocks | 3650 stress | 531 harm | 2.8 consequences | K13.12–23 capacity | Equivalent attrition. Restoring capacity alone does not resolve every injury.
+C21 Recovery and healing | L | L | 16–18 rest | 8 Long-Term Rest | P M137–140,145–149,313 Care, elapsed time and locks | 3732 recovery | 2188 recover | 2.8.3 recovery | K13.55–58 recovery | Equivalent recovery. Parallel calendar and HP gates protect minimum severity duration.
+C22 Conditions and status effects | L | L | 181 exhaustion | 8 Afflictions | P M19,54–63,133–136,316 Family penalties and panic | 3684 consequences | 531 harm | 2.8.4 waning | K9.15–39 disease | Equivalent persistent effects. Check end condition per track before removing penalties.
+C23 Environmental hazards | L | L | 12 hazards | 8 Hazardous Terrain | P M300,303–315 Separate clocks and exceptions | ?3547 zones | ?503 complications | ?2.3.3 resistance | K26.269 hazards | Equivalent environmental risk. Generic opposition alone supplies no hazard schedule.
+C24 NPC and creature architecture | L | L | 254–55 stat blocks | ?3 class entries | P M71,128,140,162,165,319 GM shortcuts and creature templates | 4610 NPC types | 1423 cohorts | 6.1 supporting cast | K31.6–10 profiles | Equivalent quick opposition. Tier minus 15 gives 15/35/55 support values.
+C25 Investigation | L | L | 187 Search | 8 Detecting Creatures | P M83,86,175–180,354 Information gates, formal clue chain not located | 2663 investigate | 676 gather | ?2.3.1 framing | K15.12–14 routes and 56–58 alert | Existing approach preferable for essential leads. Independent routes and free obvious facts reduce blockage. Detection alone is narrower.
+C26 Social interaction | L | L | 184 Influence | ?8 checks | P M86–90,188,346 Resistance and PC authority exceptions | 2796 rapport | 158–202 social actions | 6.3 patrons | K23.12–31 agency | Equivalent influence. Standing informs access without delegating player decisions.
+C27 Exploration and travel | L | L | 12 pace | 8 Travel Speed | P M236–274 Grid tasks and travel consequences | ?3835 movement | ?1746 engagement | ?2.2 equipment | K26.11–18 and 306–342 journeys | Equivalent sustained travel in T04 and T05. Tactical displacement cannot establish daily range.
+C28 Downtime | L | L | 103 crafting | 8 Downtime Mode | P M39–43,268,272–274 Rest and training, general downtime cycle undetermined | ?4276 time | 2132 activities | ?8.3 milestone | K0.12–17 time budgets | Equivalent work windows. Same hours cannot independently satisfy two full-time activities without overlap authority.
+C29 Equipment and inventory | L | L | 12 capacity | 6 Carrying Items | P M29–34,72–75,294,343 Load and durability | ?5691 extras | 1008 load | 2.2 implied gear | K14.11–16 and 45 carry | Alternative tracking. Declaring items later would change scarcity information.
+C30 Economics and trade | L | L | 101–02 services | 6 Coins and Currency | P M150,341 Compensation and event payment only, no pricing procedure located | 2820 resources | 725 coin | 9.2 community pool | K10.41–45 exchange | Equivalent purchasing at different scales. Wealth ratings obscure item-level depletion.
+C31 Crafting and construction | L | L | 103 crafting | ?6 Price | P M74,82,271,328–329 Repair detailed, creation costs undetermined | 2469 Crafts | 2455 crafting | ?2.2 equipment | K8.32–41 quality and K7.11–19 builds | Equivalent production. Keep competency gates separate from successful quality rolls.
+C32 Property and settlements | L | L | ?101 lifestyle | ?6 equipment | ? M166,197,234,266 Sites and stored items are adjacent evidence only | 6096 locations | 1340 lair | 9.1 community | K19.11–27 facilities | Equivalent persistent base in T08. Upkeep and shared identity answer different questions.
+C33 Organizations and factions | L | L | ? | ? | ? M89,339 Temporary groups are adjacent evidence only | 6128 organization | 771 tier and 831 status | 9.1 community | K11.12–26 factions | Equivalent collective actors. Relative standing and absolute power can diverge.
+C34 World simulation | L | L | ?12 hazards | ?8 downtime | P M242–243,341 Weather process and event tables | 5601 world change | 2263 NPC downtime | 9.2.5 events | K27.12–15 event chains | Equivalent offscreen change. Preserve causal IDs to distinguish follow-on effects from duplicate updates.
+C35 Resource management | L | L | ?89–100 gear | ?6 Carrying Items | P M35–37,53,254,260–265 Supply, WP and provisions | 2820 wealth | 725 stash | 9.2.1 depletion | K24.35–39 supply days | Existing approach preferable for predictable ration planning. Adjacent inventory examples do not establish burn rates. D06.
+C36 Vehicles and abstract movement | L | L | 100 vehicles | 8 Mounted Combat | P M117–122,317–340 Relative bands and transport | 2548 Drive | 174 Finesse | 2.2 vehicle | K26.64–71 and 208 travel plus chase audit | Equivalent transport. Mounted action costs do not settle B01–03.
+C37 Magic and supernatural systems | L | L | 104 spells | 7 Spell Slots | P M150–235,347–350 Seven disciplines, general spells and lookup conflict | 5840 magic | 2415 rituals | ?2.1 keywords | K18.12–14 optional anomalies | Genre-specific. Bounded anomalies need no general spell catalogue.
+C38 Psychic and special abilities | L | L | 25 classes | 7 Occult | P M107,180,349 Telepathy as magic, separate psychic engine undetermined | 6020 super skills | 926–66 special abilities | ?2.1 abilities | K18.12–14 signs limits counterplay | Genre-specific special powers. Neither occult nor broad ability evidence establishes dedicated psychic rules.
+C39 Species and nonhuman characters | L | L | 84–87 species | 2 Ancestry Entries | P M165,196,211,319 Animal and raised profiles, playable ancestry rules not located | ?5691 extras | ?926 heritage | ?3.2 heritage | K12.14–17 humans and K35.5–23 animals | Playable ancestry outside grounded scope. Creature profiles remain a separate capability.
+C40 Modularity and complexity settings | L | L | 24 multiclass | ?8 game conventions | P M17–19,33–34,68,91,356 Multiple forks, compatibility partial | 5691 extras | ?35 judgment | 2.3.4 assured option | K18.158–167 presets | Alternative switches. Do not assume optional procedures run together or promote provisional text.
+
+## Blackbox citation key
+
+- K0 [Advancement and Training.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Advancement%20and%20Training.md)
+- K1 [Agriculture.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Agriculture.md)
+- K2 [Attributes.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Attributes.md)
+- K3 [Character Creation.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Character%20Creation.md)
+- K4 [Combat.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Combat.md)
+- K5 [Competencies.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Competencies.md)
+- K6 [Competency Assessment Approval.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Competency%20Assessment%20Approval.md)
+- K7 [Construction.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Construction.md)
+- K8 [Crafting.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Crafting.md)
+- K9 [Disease.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Disease.md)
+- K10 [Economics and Trade.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Economics%20and%20Trade.md)
+- K11 [Factions and Followers.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Factions%20and%20Followers.md)
+- K12 [Game Foundations.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Game%20Foundations.md)
+- K13 [Injuries and Recovery.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Injuries%20and%20Recovery.md)
+- K14 [Inventory Rules.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Inventory%20Rules.md)
+- K15 [Investigation.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Investigation.md)
+- K16 [Occupational Attribute Development.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md)
+- K17 [Occupations.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Occupations.md)
+- K18 [Optional Rules.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Optional%20Rules.md)
+- K19 [Property and Facilities.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Property%20and%20Facilities.md)
+- K20 [Psychology.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Psychology.md)
+- K21 [Resolution.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Resolution.md)
+- K22 [Skills.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Skills.md)
+- K23 [Social Interaction.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Social%20Interaction.md)
+- K24 [Survival.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Survival.md)
+- K25 [Time and Actions.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Time%20and%20Actions.md)
+- K26 [Travel and Environment.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Travel%20and%20Environment.md)
+- K27 [World Simulation.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/World%20Simulation.md)
+- K28 [Occupational_Attribute_Allocations_Rebalanced_Proposed.csv](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Rules%20and%20Mechanics/Occupational_Attribute_Allocations_Rebalanced_Proposed.csv)
+- K29 [Game Master Rules.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Game%20Master/Game%20Master%20Rules.md)
+- K30 [Campaign Management.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Game%20Master/Campaign%20Management.md)
+- K31 [NPCs.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Game%20Master/NPCs.md)
+- K32 [Core Inventory.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Inventory/Core%20Inventory.md)
+- K33 [Signal Lost Inventory.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Inventory/Signal%20Lost%20Inventory.md)
+- K34 [Dead Zone Inventory.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Inventory/Dead%20Zone%20Inventory.md)
+- K35 [Hazards and Animals.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Worldbuilding/Hazards%20and%20Animals.md)
