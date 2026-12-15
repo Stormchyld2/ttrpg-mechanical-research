@@ -1,6 +1,6 @@
 # Master research register
 
-**Stage 6 · T06 blocked on source evidence.** No source closed. No cross-system synthesis, canonical audit, Cindrix assessment or other extraction started.
+**Stage 6–8 · Comparative audit authorized to proceed.** T06 extraction is retained, with external ambiguities treated as local evidence limitations. No Blackbox comparison or independent verification has yet been completed. Other approved systems may proceed without a pilot release gate.
 
 Measure | Evidence-backed status
 ---|---
@@ -18,4 +18,4 @@ Decisions | D01 only, see [Jay’s register](../09-Author-Decisions/Decisions.md
 
 ## Continue
 
-Obtain authoritative v1.0 clarification starting with E01, E04–08. Keep unsupported outcomes Undetermined. On new evidence record locator, update only affected findings, rerun the cited boundary cases and reassess the failed or open questions. Provide a new frozen snapshot for Claude after internal passage. Do not request permission for routine remediation. The other seven systems remain on extraction hold until independent verification and Jay’s release.
+Pin current Blackbox-Protocol-Tabletop canonical main SHA and begin source-to-Blackbox comparisons using T06's supported mechanics; do not delay on E01–16 external defects. Preserve unknowns as Undetermined. Qualify and process other approved systems in parallel with continued comparison as evidence allows. Deduplicate findings by Blackbox capability, not external publisher. Consolidate for one independent Claude review and Jay's design decisions. No canonical implementation.
