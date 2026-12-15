@@ -1,2 +1,5 @@
 # Stage 8
 Blackbox-Protocol-Tabletop README records a rules freeze. Pin current canonical commit at audit. Pair external IDs with canonical locators by intended capability. Compare procedures, math, strengths, costs, prerequisites, omissions and compatibility. Preserve design identity. Choose existing equivalent, existing Blackbox approach preferable, potential improvement, genuine mechanical deficiency, optional universal module, genre-specific module, incompatible with established design or insufficient evidence.
+
+## Canonical comparison baseline
+Blackbox-Protocol-Tabletop `main` pinned at `8b4fc0465c63d931519385ae29c8411b04aa5373` (2026-12-15). Read-only. Re-pin with change analysis if main advances; do not silently mix commits. External T06 evidence already extracted is available for comparison even when an unrelated external rule is ambiguous. Each actual Blackbox finding must cite canonical file and rule/line plus external Tnn-M evidence, distinguish documented gap from inference, describe gameplay impact and proposed disposition, and remain advisory pending Jay's decision. No findings yet verified.
