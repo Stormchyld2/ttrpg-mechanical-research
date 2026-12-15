@@ -1,5 +1,9 @@
 # Blackbox comparative audit
 
+**D08 · Resolved at [Blackbox d8d8bcca43debc2bad7f641248793a5676a2751c](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/d8d8bcca43debc2bad7f641248793a5676a2751c).** Jay approved B01–04 on 2026-12-15. [Verification](../10-Verification/Validation.md#d08-implementation-checks) supersedes historical pending labels below. Original evidence and line references remain pinned to 491fd45dabf9ecd0da019fdeadd273aafadc5853.
+
+## Historical audit evidence
+
 [Current read-only baseline](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/tree/491fd45dabf9ecd0da019fdeadd273aafadc5853) `491fd45dabf9ecd0da019fdeadd273aafadc5853`. Supersedes comparison pin 8b4fc0465c63d931519385ae29c8411b04aa5373. GitHub comparison shows one intervening commit, Resolution.md L23 only clarifies R02. No extra action, opposed bypass or free work interval. Mechanical Rules Freeze Record L5–38 pins mechanical origin ead27806fd16330286ff2873b35c57b7009b7075 and preserves approval distinctions. Apply approved exceptions including F19C. No baseline edits.
 
 Research preflight 22b1151bcdeb1459ae951e38fe269ff5f4784942. Decisions D03–05 carry the candidate, investigation and validation authority. Phase 2 Execution Record L33,59–62,103 and Phase 4 Validation Matrix establish prior checks of percentile bands, opposed results, harm, stress, initiative and vehicle cargo. Combat L44–68 distinguishes exact calculations from human tests. Phase 5 Final Readiness Record L9–26 closes prior work only. Reuse those outputs. No blanket validation inferred.

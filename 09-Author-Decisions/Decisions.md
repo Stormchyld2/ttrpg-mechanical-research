@@ -11,7 +11,7 @@ D05 Validation criterion VAL-01 (Jay, 2026-12-15): Preserve existing one-reactio
 
 D06 Jay’s resume directive controls. D02 supersedes D01’s pause. D03–05 stand. Retain extended tasks and investigation alerts, reject another clock. Retain predictable supplies, scarcity, days of supply and deprivation. Usability remains untested. No resource dice. Continue vehicle comparison and all eight sources. No canonical or freeze changes. Claude reviews consolidated evidence only.
 
-## Author queue · pending, no adoption
+## Historical queue before D08
 
 1. B01. Decide whether to align the H-12 summary with the approved specific range. No change to the specific procedure proposed.
 2. B02 and B03. Identify governing speed input and timing of joint commitment separately. Preserve action budgets.
@@ -20,3 +20,7 @@ D06 Jay’s resume directive controls. D02 supersedes D01’s pause. D03–05 st
 [B01 wording](../07-Blackbox-Gap-Analysis/Discrepancies.md) · [B02–04 options and tradeoffs](../07-Blackbox-Gap-Analysis/Ambiguities.md). CAND-01 remains a candidate only. INV-01 and provisional INV-02 carry no recommendation for adoption. VAL-01 supports retaining the present budget within modeled cases. Cindrix opportunities remain research. No action required on E01–16.
 
 D07 Jay’s depth directive retains D03–06 and INV-02 as investigation only. Vehicle framework and mechanical freeze remain. No disposition above is approved.
+
+## D08 · Jay, 2026-12-15
+
+Approved and implemented at Blackbox d8d8bcca43debc2bad7f641248793a5676a2751c. B01 align H-12 to F12B. B02 use available top classes or GM-declared feasible classes, current class for collision. B03 settle once at second commitment with no refund on cancellation. B04 explicitly allow independent per-target eligibility, no membership bonus. These four exceptions leave the mechanical freeze active. All four decisions supersede the pending queue above. CAND-01, INV-01, INV-02 and VAL-01 unchanged.

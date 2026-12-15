@@ -1,5 +1,9 @@
 # Supported discrepancies
 
+**D08 · Resolved at [Blackbox d8d8bcca43debc2bad7f641248793a5676a2751c](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/d8d8bcca43debc2bad7f641248793a5676a2751c).** Jay approved B01–04 on 2026-12-15. [Verification](../10-Verification/Validation.md#d08-implementation-checks) supersedes historical pending labels below. Original evidence and line references remain pinned to 491fd45dabf9ecd0da019fdeadd273aafadc5853.
+
+## Historical audit evidence
+
 All records inherit the [audit pin](Audit.md), all-era scope where the named module applies, and **pending Jay, no change authorized**. Blackbox line evidence and T06 M references are Documented. Effects are Derived for fixed inputs. Diagnoses are Inferred and directions Proposed. External references establish relevance only.
 
 ## B01 · C23/C36 · Documentation inconsistency · High confidence

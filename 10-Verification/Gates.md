@@ -6,4 +6,4 @@ Use the consolidated handoff for independent Claude review. A desk result is nev
 
 ## Scoped review result
 
-Forty rows traced. Access and depth remain partial as recorded in Progress. Blackbox evidence pinned in Audit. B01 supported as documentation only. B02–04 reproducible alternative readings, pending rulings. Tests cover timing, damage, modifier, help and group dependencies with limits in Validation. Optional alternatives excluded from confirmed defects. No comprehensive closure or independent sign-off.
+Forty rows traced. Access and depth remain partial as recorded in Progress. Blackbox evidence pinned in Audit. B01 supported as documentation only. B02–04 reproducible alternative readings, resolved under D08. See Validation for post-change checks. Tests cover timing, damage, modifier, help and group dependencies with limits in Validation. Optional alternatives excluded from confirmed defects. No comprehensive closure or independent sign-off.

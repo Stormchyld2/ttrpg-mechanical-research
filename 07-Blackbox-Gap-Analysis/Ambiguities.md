@@ -1,5 +1,9 @@
 # Procedural ambiguities
 
+**D08 · Resolved at [Blackbox d8d8bcca43debc2bad7f641248793a5676a2751c](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/d8d8bcca43debc2bad7f641248793a5676a2751c).** Jay approved B01–04 on 2026-12-15. [Verification](../10-Verification/Validation.md#d08-implementation-checks) supersedes historical pending labels below. Original evidence and line references remain pinned to 491fd45dabf9ecd0da019fdeadd273aafadc5853.
+
+## Historical audit evidence
+
 All three are pending Jay. [Baseline and scope](Audit.md) and [evidence conventions](Discrepancies.md) apply. These are questions about authority, with no confirmed defect or inferred design intent. Proposed readings are scenario assumptions only. Optional Rules L93,166–170 governs availability across eras and presets.
 
 ## B02 · C36/C04 · Procedural ambiguity · Moderate confidence
