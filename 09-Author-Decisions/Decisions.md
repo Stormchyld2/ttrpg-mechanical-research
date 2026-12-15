@@ -17,4 +17,6 @@ D06 Jay’s resume directive controls. D02 supersedes D01’s pause. D03–05 st
 2. B02 and B03. Identify governing speed input and timing of joint commitment separately. Preserve action budgets.
 3. B04. Decide contributor reuse for the optional multi-target case only.
 
-[Evidence and examples](../07-Blackbox-Gap-Analysis/Discrepancies.md). CAND-01 remains a candidate only. INV-01 and provisional INV-02 carry no recommendation for adoption. VAL-01 supports retaining the present budget within modeled cases. Cindrix opportunities remain research. No action required on E01–16.
+[B01 wording](../07-Blackbox-Gap-Analysis/Discrepancies.md) · [B02–04 options and tradeoffs](../07-Blackbox-Gap-Analysis/Ambiguities.md). CAND-01 remains a candidate only. INV-01 and provisional INV-02 carry no recommendation for adoption. VAL-01 supports retaining the present budget within modeled cases. Cindrix opportunities remain research. No action required on E01–16.
+
+D07 Jay’s depth directive retains D03–06 and INV-02 as investigation only. Vehicle framework and mechanical freeze remain. No disposition above is approved.

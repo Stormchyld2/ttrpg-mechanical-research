@@ -16,7 +16,7 @@ Documented Blackbox locators below use Rules and Mechanics unless prefixed with 
 
 ## Consolidated assessment
 
-The strongest supported inconsistency is the lower endpoint of the collision reference. Two pursuit questions and one optional group question affect reproducibility. These are narrower than a missing vehicle or conflict subsystem. No whole missing core capability established. See [B01–04](Discrepancies.md) for individual evidence, confidence and acceptance tests. [CAND-01](Candidates.md) is the only enhancement under consideration. [INV-01 and INV-02](Investigations.md) remain investigations. [VAL-01 and comparative checks](../10-Verification/Validation.md) separate enumeration from player experience.
+The supported documentation inconsistency is the lower endpoint of the collision reference. Two pursuit questions and one optional group question affect reproducibility. These are narrower than a missing vehicle or conflict subsystem. No whole missing core capability established. See [B01](Discrepancies.md) and [B02–04](Ambiguities.md) for individual evidence, confidence and acceptance tests. [CAND-01](Candidates.md) is the only enhancement under consideration. [INV-01 and INV-02](Investigations.md) remain investigations. [VAL-01 and comparative checks](../10-Verification/Validation.md) separate enumeration from player experience.
 
 [Forty category comparisons](../06-Comparative-Matrix/Coverage.md) supply exact locators for the following inferences. [Limits](../10-Verification/Limitations.md) constrain each claim.
 
