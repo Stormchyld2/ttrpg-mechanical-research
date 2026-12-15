@@ -1,2 +1,4 @@
 # Jay’s decisions
 D01 Founding directive §§4,18,21 authorizes the eight listed candidates, T06 pilot and main publication. Further extraction requires Claude review and Jay’s express release. Record future decisions by ID, evidence, scope and effect.
+
+D02 Superseding scope decision (Jay): Blackbox Protocol is the audited subject; external systems supply comparative evidence. No outside source defect or errata investigation may block the audit. Continue across the already approved eight systems without routine source pauses. Preserve existing T06 extraction and qualify uncertain claims as insufficient evidence. Record Blackbox-specific discrepancies against pinned canonical authority; defer design adoption to Jay. Claude verification occurs at consolidated handoff, not as a pilot release gate.
