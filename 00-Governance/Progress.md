@@ -13,7 +13,7 @@ Extrapolation | [27 shared X analyses](../04-Mechanical-Extrapolation/T06.md), n
 Interactions | [48 I records](../05-Mechanical-Interactions/T06.md)
 Open evidence | [Sixteen localized exclusions](../10-Verification/Limitations.md) plus source access limits. Four Blackbox findings B01–04.
 Completed gates | Consolidated gate open. Historical pilot gate superseded.
-Independent review | Claude pending. No independent verdict
+Independent review | [Claude handoff](../10-Verification/Claude.md) pending. No independent verdict
 Decisions | D01–06, see [Jay’s register](../09-Author-Decisions/Decisions.md)
 
 ## Continue

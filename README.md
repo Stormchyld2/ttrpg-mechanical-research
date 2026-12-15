@@ -9,3 +9,5 @@ Start with [operating rules](AGENTS.md), [progress](00-Governance/Progress.md), 
 
 
 Read the [source map](02-Source-Documents/T06.md), [extraction field key](03-Mechanical-Extraction/Standard.md), [mathematics](04-Mechanical-Extrapolation/T06.md), [interactions](05-Mechanical-Interactions/T06.md) and [preliminary evaluation](06-Comparative-Matrix/T06.md). The pilot gate and standalone handoff are historical only.
+
+[Consolidated Claude handoff](10-Verification/Claude.md) · pending independent review.
