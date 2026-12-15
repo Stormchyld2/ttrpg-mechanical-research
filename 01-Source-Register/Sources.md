@@ -10,11 +10,11 @@ Qualified means authenticated and suitable for analysis within the stated bounda
 
 ## T01 · Hold for exact ORC document
 
-Chaosium, Basic Roleplaying. [SRD legal introduction](https://brp.chaosium.com/using-the-brp-srd/) identifies BRPSRD1.0 under BRP Open Game License 1.0. [ORC notice](https://www.chaosium.com/orclicense) does not establish that this is the requested ORC reference. Accessible leads only. Obtain title page and matching ORC notice before assigning edition, date, owner, licensed mechanics, reserved material, credits or redistribution rights.
+Chaosium, Basic Roleplaying. [SRD legal introduction](https://brp.chaosium.com/using-the-brp-srd/) identifies BRPSRD1.0 under BRP Open Game License 1.0. [ORC notice](https://www.chaosium.com/orclicense) does not establish that this is the requested ORC reference. Accessible leads only. The ORC page identifies Basic Roleplaying: Universal Game Engine, © 2024 Chaosium Inc., Jason Durall and Steve Perrin, with attribution and trademark exclusions. That notice does not authenticate an ORC SRD file. Obtain title page and matching ORC notice before assigning edition, date, owner, licensed mechanics, reserved material, credits or redistribution rights.
 
 ## T02 · Publisher confirmed, file pending
 
-[Mythras Imperative (PDF)](https://thedesignmechanism.com/mythras-imperative/), The Design Mechanism. Accessible product description confirms ORC d100 rules. Verify actual SRD file, edition, date, rights holder, attribution and reserved content before relying on ORC redistribution. Exclude full Mythras and supplements.
+[Mythras Imperative (PDF)](https://thedesignmechanism.com/mythras-imperative/), The Design Mechanism. SKU TDMORC002-PDF. Accessible product description confirms ORC d100 rules. Verify actual SRD file, edition, date, rights holder, attribution and reserved content before relying on ORC redistribution. Exclude full Mythras and supplements.
 
 ## T04 · Qualified for research
 
@@ -24,13 +24,13 @@ Chaosium, Basic Roleplaying. [SRD legal introduction](https://brp.chaosium.com/u
 
 [Pathfinder Player Core](https://2e.aonprd.com/Sources.aspx?ID=216), Paizo Inc. © 2023, second edition Remaster, November 15 2023. Accessible Archives of Nethys source index labels Spring 2026 first printing errata 2/6/2026. Include only rules and entries explicitly credited to this book at that revision, including character options and play procedures. Exclude legacy text, linked other sources, GM Core and supplements. [License list](https://2e.aonprd.com/Licenses.aspx) includes book credits. Verify book ORC designation, attribution chain and reserved content before reuse. No site redistribution assumed.
 
-## T07 · Accessible, edition pin pending
+## T07 · Qualified for research
 
-[Fate Core System](https://fate-srd.com/fate-core), Evil Hat Productions LLC. Core characters, aspects, actions and conflicts only. Exclude Accelerated, other games, art, fonts and logos. Site footer identifies CC BY 3.0 Unported. Redistribution and adaptation require credit including named creators per footer, source, license and modification notice. Confirm Core-only version and date against [licensing](https://fate-srd.com/official-licensing-fate).
+[Fate Core System](https://fate-srd.com/fate-core), Evil Hat Productions LLC. Core characters, aspects, actions and conflicts only. Exclude Accelerated, other games, art, fonts and logos. Site footer identifies CC BY 3.0 Unported. Redistribution and adaptation require credit including named creators per footer, source, license and modification notice. The [official licensing page](https://fate-srd.com/official-licensing-fate) distinguishes the website from the [official archive](https://fate-srd.com/downloads/CC-BY-SRDs.zip). Pin only CC-BY SRDs/Fate-Core-SRD-CC.html, heading Fate Core System ©2013 Evil Hat Productions LLC, 754413 bytes, SHA-256 e61ae592995361f741f6ec5ec0c1e471fc25dbb99d6eb455e2f96378be8dffa0. File dated November 10 2023 in archive, no numbered revision established. Use full opening credit including Accelerated alongside own copyright at equal size.
 
-## T08 · Accessible, revision pin pending
+## T08 · Qualified for research
 
-[Blades in the Dark System Reference Document](https://bladesinthedark.com/basics), One Seven Design, John Harper. Actions, crews, scores and downtime within SRD. [Licensing](https://bladesinthedark.com/licensing) sets CC BY 3.0 Unported for SRD content. Use supplied One Seven Design and Harper credit with license URL and identify changes. No core book translation or broader asset grant. Confirm copyright line, date and frozen edition.
+[Blades in the Dark System Reference Document](https://bladesinthedark.com/basics), One Seven Design, John Harper. Actions, crews, scores and downtime within SRD. [Licensing](https://bladesinthedark.com/licensing) sets CC BY 3.0 Unported for SRD content. Use supplied One Seven Design and Harper credit with license URL and identify changes. No core book translation or broader asset grant. Official site's source link resolves to this [text revision](https://github.com/amazingrando/blades-in-the-dark-srd-content/tree/f141ed2c4ed8061b6833a57e37a314a03e4166ce) dated April 8 2022. README confirms title and license. Use Markdown once, excluding parallel HTML duplicates. Original publication day and numbered revision undetermined. One Seven Design controls the trademark, no logo permission inferred.
 
 ## T13 · Qualified for research
 
