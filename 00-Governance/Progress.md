@@ -1,2 +1,2 @@
 # Master ledger
-Stage 2. Qualified for analysis T04 T06 T13. Five holds in 01. T06 has a 45-page map, 4966 line positions. Reconcile embedded material before closing coverage. No passed gates, independent review, category assessments, extractions, analyses or interactions recorded yet. D01 governs. Continue T06 only.
+Stage 3. T04 T06 T13 qualified for analytical use. Five holds in 01. T06 map P1–45. 354 draft records, no accepted closure. Categories, analyses, interaction counts and reconciliation pending. No passed gates or Claude review. D01 applies. Continue with X analysis and issue reconciliation.
