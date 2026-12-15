@@ -23,4 +23,15 @@ E16 | C38 ability costs | Universal point budget across variants
 
 ## Unresolved evidence
 
-T01 and T02 require matching authorized documents. T05 is limited to the named web chapters and appendix. See [source register](../01-Source-Register/Sources.md). The matrix samples capabilities in T04/05/07/08/13. It does not certify nested variants, every linked entry or full section dispositions. T06 C32–33 remain indirect. No inference of commercial game absence. Physical table usability, GM time and actual frequency of reaction use remain unmeasured. For Blackbox questions see B01–04, INV-01 and VAL-01.
+T01 and T02 require matching authorized documents. T05 is limited to the named web chapters, appendix and six action pages. See [source register](../01-Source-Register/Sources.md). The matrix samples capabilities in T04/05/07/08/13. It does not certify nested variants, every linked entry or full section dispositions. T06 C32–33 remain indirect. No inference of commercial game absence. Physical table usability, GM time and actual frequency of reaction use remain unmeasured. For Blackbox questions see B01–04, INV-01–02 and VAL-01.
+
+## Unresolved comparison boundaries
+
+The matrix marks each unresolved cell with ?. These questions define what would materially change the assessment. A partial example does not establish parity.
+
+* C06, C14–19. Distinguish a direct opposed roll from a static DC, emotional consequences from personality rules, lasting ties from momentary persuasion and action sequencing from narrative framing.
+* C23–28. A generic contest alone cannot supply exposure intervals, NPC construction, independent evidence routes, sustained travel accounting or a usable downtime procedure.
+* C31–35. Equipment repair does not define production. Living costs, a temporary group and elapsed time do not establish settlement ownership, continuing faction behavior or causal simulation. Carrying capacity does not determine consumption.
+* C38–40. Broad abilities, heritage descriptions and GM discretion do not alone establish psychic procedures, nonhuman player architecture or switchable complexity.
+
+T01/T02 requalification attempts are recorded in Sources. Reopen on new authorized material. The B01 reference search covers K0–38 and does not certify unexamined files. B02 class selection, B03 commitment and cancellation, and B04 contributor reuse require rulings. The approved framework stays in force.

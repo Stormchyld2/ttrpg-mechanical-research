@@ -85,3 +85,6 @@ C40 Modularity and complexity settings | L | L | 24 multiclass | ?8 game convent
 - K33 [Signal Lost Inventory.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Inventory/Signal%20Lost%20Inventory.md)
 - K34 [Dead Zone Inventory.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Inventory/Dead%20Zone%20Inventory.md)
 - K35 [Hazards and Animals.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Worldbuilding/Hazards%20and%20Animals.md)
+- K36 [Settlements.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Worldbuilding/Settlements.md)
+- K37 [Character Sheets.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Characters/Character%20Sheets.md)
+- K38 [Phase 5 Final Readiness Record.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/491fd45dabf9ecd0da019fdeadd273aafadc5853/Phase%205%20Final%20Readiness%20Record.md)

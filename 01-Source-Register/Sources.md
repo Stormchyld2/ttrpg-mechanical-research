@@ -14,9 +14,13 @@ Chaosium, Basic Roleplaying. [SRD legal introduction](https://brp.chaosium.com/u
 
 The [download](https://www.chaosium.com/brp-current-srd-download/) returned the 23-page April 2020 OGL document (p2, SHA-256 7a019c8afe81ffb43eb6e1f198234c1e7c595d101835ecd448aed6f4de32da88). Excluded.
 
+Depth-pass retry. [Publisher resources](https://www.chaosium.com/basic-roleplaying-resources/) offered a quickstart and supporting files. [ORC notice](https://www.chaosium.com/orc-license/) identifies the commercial Universal Game Engine. The SRD route again served [BRP SRD 1.0.2.pdf](https://www.chaosium.com/content/FreePDFs/BRP/BRP%20SRD%201.0.2.pdf), same digest as above. The filename does not supersede the internal license. Neither a quickstart nor a commercial license notice authenticates the requested ORC reference. Scope and stable citations for that precise file remain unresolved.
+
 ## T02 · Publisher confirmed, file pending
 
 [Mythras Imperative (PDF)](https://thedesignmechanism.com/mythras-imperative/), The Design Mechanism. SKU TDMORC002-PDF. Accessible product description confirms ORC d100 rules. Verify actual SRD file, edition, date, rights holder, attribution and reserved content before relying on ORC redistribution. Exclude full Mythras and supplements.
+
+Depth-pass retry. [Free Downloads](https://thedesignmechanism.com/free-downloads/) links the same zero-price product. The product page confirms the title and ORC description but no direct versioned rule file was established through those links. No checkout or account creation. The listing is stable enough for product identity only. No substitutions from Classic Fantasy Imperative or full Mythras. Maintain hold until the actual file and its notice are available.
 
 ## T04 · Qualified for research
 

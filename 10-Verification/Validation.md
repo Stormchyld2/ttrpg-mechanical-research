@@ -41,3 +41,14 @@ Derived for independent fair dice, no unrelated bonuses. Locators use the [matri
 * **Growth.** K0.12 at skill s below 99. Expected increase per mark is (100−s)/100 times the mean of min(j,99−s) for j=1…4. Enumerating all 2,000 D100/D20 pairs gives 1.25, .125, .09, .0525 and .02 at 50,95,96,97,98. At 99 no check. At 98 the two winning faces include 100, each granting one point. Substituting the task critical-failure rule would halve that rate.
 * **Initiative.** K25.24–32 effective DEX/PER 49/50 → 50/50 changes stat 49 to 50 and modifier −1 to 0, using floor even below zero. Against a fixed IM0 opponent the strict score advantage rises from 171/400 to 190/400 (sum 1…18 versus 1…19). Tiebreaks still apply. This can alter the ordering in B03 without authorizing a new action.
 * **Recovery.** K13.55 stable, moderate, four HP below full, no further losses. At R59 without care four eligible intervals are necessary. At R60 two restore HP but reassessment still waits until three. With successful qualifying care every interval, ceiling of 4/3 still cannot shorten that floor. T08 L2188 recovery progress and T13 §2.8.3 consequences cannot supply missing Blackbox care prerequisites.
+
+
+## Findings resolution checks
+
+[Documentation test](../07-Blackbox-Gap-Analysis/Discrepancies.md) and [round traces](../07-Blackbox-Gap-Analysis/Ambiguities.md) use the audit baseline. These are desk checks. Proposed sequencing has no canonical force.
+
+* B01. On EQ-108 with full 2 Hull, the Low profile disables on 15 of 20 faces, Moderate on all 20. Difference equals the five faces in the first base band. An open occupant also sees the one-point profile shift before HP clamp. This verifies why the conflicting summary matters.
+* B02. Highway minus Urban spans two adjacent steps. Urban minus Urban spans none. A slower pursuer's chance of closing switches from zero to 3,725/10,000 at equal T50 under the alternative scene assumption. This is conditional on feasibility.
+* B03. With A rolling 49 against 50, a B roll of 51–58 at 60 succeeds with margin 9–2. At 50 each fails. Thus at least eight possible B faces reverse the strict winner for that fixed A roll. Face 59 at 60 instead ties margin 1. The example does not estimate how often an intervening change occurs.
+* B04. Local independent caps allow at most four hits in the two-member, two-target example. Two contributions assigned once can produce at most two. This is a ceiling comparison with qualifying rolls, not a prediction of observed harm.
+* The six-system checks in [Audit](../07-Blackbox-Gap-Analysis/Audit.md) include team roll probabilities, conditional costs and elapsed-time floors. No human playtest or balance verdict follows.
