@@ -1,2 +1,37 @@
-# Qualification queue
-T01 BRP ORC, T02 Mythras Imperative, T04 D&D 5.2.1, T05 Pathfinder Remaster Player Core only, T06 YZE 1.0, T07 Fate Core, T08 Blades SRD, T13 QuestWorlds SRD. Pending evidence.
+# Source qualification register
+
+Qualified means authenticated and suitable for analysis within the stated boundary. No permission to republish a book or site is implied. Unknown dates, revision numbers, coverage outside a named scope and rights not specified below remain undetermined. Links are evidence locators.
+
+## T06 · Qualified for research
+
+[Year Zero Engine Standard Reference Document v1.0](https://freeleaguepublishing.com/wp-content/uploads/2023/11/YZE-Standard-Reference-Document.pdf), Tomas Härenstam, Free League, © 2023 Fria Ligan AB (p1). Publication day undetermined. Author upload and [publisher listing](https://freeleaguepublishing.com/community-content/free-tabletop-licenses/) download agree, 972734 bytes, 45 pages, SHA-256 5bd19db54f41631344b4e46adb1c7610794fbd80315b9c635111318453cf777a. Scope all six chapters including variants and examples, excluding separate games, settings and assets.
+
+[Year Zero Engine Free Tabletop License 1.1](https://freeleaguepublishing.com/wp-content/uploads/2026/03/Year-Zero-Engine-License-Agreement-version-1.1.pdf), March 31 2026, SHA-256 46c672650c0b6e33443cde152604fb6b64b39916804cef1b9a185be68f569b21. Current publisher link, distinct from SRD revision. §§1–3,6–8 allow incorporation in qualifying tabletop games, modules or expansions in print, PDF or VTT subject to terms. No blanket standalone redistribution. Excludes unrelated text, art and brands. Optional official logo subject to conditions. Include license copy/link and nonendorsement notice with game and associated promotion. Disclose generative AI text/art on supplement cover and sales offer if applicable. This AI-assisted research is unaffiliated with and neither sponsored nor endorsed by Fria Ligan AB. The Year Zero Engine SRD is referenced under its Free Tabletop License. No source files mirrored.
+
+## T01 · Hold for exact ORC document
+
+Chaosium, Basic Roleplaying. [SRD legal introduction](https://brp.chaosium.com/using-the-brp-srd/) identifies BRPSRD1.0 under BRP Open Game License 1.0. [ORC notice](https://www.chaosium.com/orclicense) does not establish that this is the requested ORC reference. Accessible leads only. Obtain title page and matching ORC notice before assigning edition, date, owner, licensed mechanics, reserved material, credits or redistribution rights.
+
+## T02 · Publisher confirmed, file pending
+
+[Mythras Imperative (PDF)](https://thedesignmechanism.com/mythras-imperative/), The Design Mechanism. Accessible product description confirms ORC d100 rules. Verify actual SRD file, edition, date, rights holder, attribution and reserved content before relying on ORC redistribution. Exclude full Mythras and supplements.
+
+## T04 · Qualified for research
+
+[System Reference Document 5.2.1](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf), Wizards of the Coast LLC, D&D revised fifth edition. [Release hub](https://www.dndbeyond.com/srd). English 364-page PDF accessible, modified April 29 2025 per metadata, SHA-256 8974902d109d6e63672d7c490bde9ccf052410503d9cfa768237154fbc5e3d87. Characters, play, spells and creatures within PDF only. Exclude 5.1 and commercial-only options. CC BY 4.0 permits redistribution and adaptation. Use exact p1 statement with both links, identify changes, retain notices and avoid additional Wizards credits.
+
+## T05 · Scope fixed, rights review pending
+
+[Pathfinder Player Core](https://2e.aonprd.com/Sources.aspx?ID=216), Paizo Inc. © 2023, second edition Remaster, November 15 2023. Accessible Archives of Nethys source index labels Spring 2026 first printing errata 2/6/2026. Include only rules and entries explicitly credited to this book at that revision, including character options and play procedures. Exclude legacy text, linked other sources, GM Core and supplements. [License list](https://2e.aonprd.com/Licenses.aspx) includes book credits. Verify book ORC designation, attribution chain and reserved content before reuse. No site redistribution assumed.
+
+## T07 · Accessible, edition pin pending
+
+[Fate Core System](https://fate-srd.com/fate-core), Evil Hat Productions LLC. Core characters, aspects, actions and conflicts only. Exclude Accelerated, other games, art, fonts and logos. Site footer identifies CC BY 3.0 Unported. Redistribution and adaptation require credit including named creators per footer, source, license and modification notice. Confirm Core-only version and date against [licensing](https://fate-srd.com/official-licensing-fate).
+
+## T08 · Accessible, revision pin pending
+
+[Blades in the Dark System Reference Document](https://bladesinthedark.com/basics), One Seven Design, John Harper. Actions, crews, scores and downtime within SRD. [Licensing](https://bladesinthedark.com/licensing) sets CC BY 3.0 Unported for SRD content. Use supplied One Seven Design and Harper credit with license URL and identify changes. No core book translation or broader asset grant. Confirm copyright line, date and frozen edition.
+
+## T13 · Qualified for research
+
+[QuestWorlds System Reference Document 0.97](https://github.com/ChaosiumInc/QuestWorlds/tree/5e57ff946c8488ac3a1cbd8f3867e0df22308e45), Chaosium, Moon Design Publications LLC © 2019–2023. Accessible author repository revision February 24 2025. [History](https://questworlds.chaosium.com/version-history/) dates initial SRD to 2020. Abstract contests and scalable abilities only, excluding commercial book and predecessor games. [§0.1](https://github.com/ChaosiumInc/QuestWorlds/blob/5e57ff946c8488ac3a1cbd8f3867e0df22308e45/0.1_Legal_Information.md) specifies ORC for licensed material. Preserve ORC notice, Moon Design credit and requested logo per §0.1.2 for derivatives, exclude reserved artwork, marks and design. No claim of v1.0.
