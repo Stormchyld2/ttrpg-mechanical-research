@@ -1,0 +1,2 @@
+# Stage 9
+cindrix-ttrpg-foundation returned empty at intake. Recheck on substantive change. Separate capability from presentation in modern, historical, fantasy, horror, science-fiction and post-collapse contexts. Classify each cited opportunity as universal core capability, optional universal subsystem, genre-specific module, complexity-setting variant, design principle only, incompatible with the foundation or deferred pending additional evidence.

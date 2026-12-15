@@ -1,0 +1,2 @@
+# Stage 8
+Blackbox-Protocol-Tabletop README records a rules freeze. Pin current canonical commit at audit. Pair external IDs with canonical locators by intended capability. Compare procedures, math, strengths, costs, prerequisites, omissions and compatibility. Preserve design identity. Choose existing equivalent, existing Blackbox approach preferable, potential improvement, genuine mechanical deficiency, optional universal module, genre-specific module, incompatible with established design or insufficient evidence.
