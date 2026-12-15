@@ -1,10 +1,5 @@
-# Source closure
-Require five evidenced yes answers. Any unknown or failure blocks closure.
+# Blackbox comparative gate
 
-1. Does inventory account for all accessible units and dispositions?
-2. Do records capture every procedure, exception, variant and dependency?
-3. Can a reader resolve play from inputs through limits and outcomes?
-4. Are interactions and cross-category links reconciled?
-5. Is each claim sourced or explicitly classified and traceable?
+Review all forty categories, adequacy of accessible external evidence, exact current canonical authority, support for each discrepancy, interaction coverage, separation of design alternatives from deficiencies, and disclosure of material limitations. Check mathematics at boundary cases. Correct or withdraw unsupported claims. An uncertain external clause affects its own comparison only. No publication audit, external repair, publisher contact or errata hunt.
 
-Check structure separately. Give Claude exact version, frozen commit, document paths, accomplishments, open issues and limits. Require independent coverage, depth, mathematical, consistency, evidence and gate tests. Record verdict only on receipt.
+Use the consolidated handoff for independent Claude review. A desk result is never a human playtest. Older T06 gates and handoffs are historical records only.
