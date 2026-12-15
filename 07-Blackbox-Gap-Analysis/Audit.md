@@ -34,3 +34,13 @@ Modularity | C32–33 settlement and faction evidence comes from T07/08/13 indep
 ## Internal gate
 
 All forty categories have canonical anchors. Source breadth is partial, especially T01/02 and catalogue-level options. Direct comparisons support the scoped findings above. Interactions checked include helper caps, initiative with pursuit, group action allocation, growth near cap and injury with elapsed time. See Validation for independent calculations. No claim of comprehensive closure or independent verification. Reopen a claim only on a relevant source change, counterexample or new authority.
+
+
+## Player Core action checks
+
+Documented comparisons use the five T05 action IDs in the source register. Judgments apply to the stated task.
+
+* **C07/18 Aid 2292 p416.** Preparation plus a reaction and a check expose the helper to opportunity cost and the recipient to a possible penalty. With +5 against typical DC15, faces 1, 2–9, 10–19, 20 give critical failure, failure, success and critical success. At base award scale and without competing modifiers, mean change is (−1+10+2)/20 = +0.55, or 2.75 percentage points for a subsequent binary d20 test away from extremes. Cross-check by averaging 1 case at −5 points, 8 unchanged, 10 at +5 and 1 at +10. K21.145–154 eligible +5 is predictable. Provisional Help (K25.110, status per K18.159) spends a main with expiry and no retrospective reaction increase. An additional helper roll would alter both timing and risk.
+* **C25 Recall Knowledge 2367 p231 and Gather Information 2391 p239.** A narrowed question can be withdrawn before commitment. Canvassing ordinarily consumes about two hours. Critical failure can misinform. K15.12–14 already separates rumor from verified evidence. Two reports derived from the same inaccessible premise do not rescue a blocked investigation. Keep provenance and alternate routes even when the first answer proves false.
+* **C26 Make an Impression 2392 p239.** A minute of conversation can change attitude for the interaction. Extending to as many as five costs −2. K23.12–31 separately tests authority and plausible concessions. Making a spokesperson agreeable cannot itself establish authority to bind the faction. Equivalent social access, distinct group scope. No evidence for importing a blanket group penalty.
+* **C31 Craft 2385 p237.** Access, training, equipment and at least half price in materials precede production. A formula reduces two days of setup to one, not necessarily total time by half. K8.11–20,32–41 uses explicit quantities, work, elapsed minima and quality. A workspace shortage remains a bottleneck after reducing labor. The project contract can express prerequisites without a universal exchange rate between currency and time.
