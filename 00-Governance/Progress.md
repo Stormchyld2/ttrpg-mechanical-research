@@ -8,7 +8,7 @@ Qualified for research | T04 T06 T07 T08 T13. T05 bounded chapter evidence only.
 Inventoried | [T06](../02-Source-Documents/T06.md) P01–45, 4,966 PDF text line positions, 649 anchor ranges including 46 explanatory, duplicate or nonmechanical ranges. Nested units excluded from count
 Completed assessments | 0 of 320
 Partial assessments | [240 screens](../06-Comparative-Matrix/Coverage.md) across six sources including 195 examples and 45 insufficient. 80 held.
-Extraction | 359 primary M records, M1–359. Subordinate table results, key entries and cross-links excluded. Subject to gate review
+Extraction | 70 named spells examined within 359 primary M records, M1–359. Subordinate table results, key entries and cross-links excluded. Subject to gate review
 Extrapolation | [27 shared X analyses](../04-Mechanical-Extrapolation/T06.md), not 359 standalone proofs
 Interactions | [48 I records](../05-Mechanical-Interactions/T06.md)
 Open evidence | [Sixteen localized exclusions](../10-Verification/Limitations.md) plus source access limits. Four Blackbox findings B01–04.
@@ -18,4 +18,4 @@ Decisions | D01–06, see [Jay’s register](../09-Author-Decisions/Decisions.md
 
 ## Continue
 
-Cross-check comparison math, consolidate findings and pin Claude review.
+[Audit](../07-Blackbox-Gap-Analysis/Audit.md) and [validation](../10-Verification/Validation.md) cover B01–04, one candidate, two investigations, VAL-01 and five Cindrix directions. Review consolidated evidence independently. Next source work on available material is nested option coverage, starting with T05 separately attributed skill actions against C07/25/26/31. Keep T01/02 held until exact files are available.

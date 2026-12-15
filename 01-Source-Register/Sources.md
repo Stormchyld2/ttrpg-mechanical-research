@@ -39,3 +39,11 @@ Analytical access confirmed for these Archives of Nethys Player Core chapter pag
 ## T13 · Qualified for research
 
 [QuestWorlds System Reference Document 0.97](https://github.com/ChaosiumInc/QuestWorlds/tree/5e57ff946c8488ac3a1cbd8f3867e0df22308e45), Chaosium, Moon Design Publications LLC © 2019–2023. Accessible author repository revision February 24 2025. [History](https://questworlds.chaosium.com/version-history/) dates initial SRD to 2020. Abstract contests and scalable abilities only, excluding commercial book and predecessor games. [§0.1](https://github.com/ChaosiumInc/QuestWorlds/blob/5e57ff946c8488ac3a1cbd8f3867e0df22308e45/0.1_Legal_Information.md) specifies ORC for licensed material. Preserve ORC notice, Moon Design credit and requested logo per §0.1.2 for derivatives, exclude reserved artwork, marks and design. No claim of v1.0.
+
+## Credits for comparative references
+
+Original analysis and abbreviated descriptions. No endorsement or reproduction of game editions. T08 references Blades in the Dark by John Harper, One Seven Design, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+This work is based on Fate Core System and Fate Accelerated Edition (found at http://www.faterpg.com/), products of Evil Hat Productions, LLC, developed, authored, and edited by Leonard Balsera, Brian Engard, Jeremy Keller, Ryan Macklin, Mike Olson, Clark Valentine, Amanda Valentine, Fred Hicks, and Rob Donoghue, and licensed for our use under the Creative Commons Attribution 3.0 Unported license (http://creativecommons.org/licenses/by/3.0/).

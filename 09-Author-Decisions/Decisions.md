@@ -10,3 +10,11 @@ D04 Investigation INV-01 (Jay, 2026-12-15): Examine **player choice over extra b
 D05 Validation criterion VAL-01 (Jay, 2026-12-15): Preserve existing one-reaction combat economy pending targeted verification. Test whether defensive reactions measurably reduce harm/hit risk, reaction timing offers meaningful choice, and positioning/cover/movement provide practical alternatives after a reaction is spent. Include one-on-one, one-versus-three, and ranged/limited-cover scenarios; distinguish mathematical enumeration from future human playtesting. No extra reactions, bonuses, or rule changes authorized. Reopen only on demonstrated failure of criteria.
 
 D06 Jay’s resume directive controls. D02 supersedes D01’s pause. D03–05 stand. Retain extended tasks and investigation alerts, reject another clock. Retain predictable supplies, scarcity, days of supply and deprivation. Usability remains untested. No resource dice. Continue vehicle comparison and all eight sources. No canonical or freeze changes. Claude reviews consolidated evidence only.
+
+## Author queue · pending, no adoption
+
+1. B01. Decide whether to align the H-12 summary with the approved specific range. No change to the specific procedure proposed.
+2. B02 and B03. Identify governing speed input and timing of joint commitment separately. Preserve action budgets.
+3. B04. Decide contributor reuse for the optional multi-target case only.
+
+[Evidence and examples](../07-Blackbox-Gap-Analysis/Discrepancies.md). CAND-01 remains a candidate only. INV-01 and provisional INV-02 carry no recommendation for adoption. VAL-01 supports retaining the present budget within modeled cases. Cindrix opportunities remain research. No action required on E01–16.

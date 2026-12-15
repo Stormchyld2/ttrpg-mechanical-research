@@ -13,3 +13,24 @@ Documented Blackbox locators below use Rules and Mechanics unless prefixed with 
 * **Turn cost.** Combat L395–421 and Time and Actions L21. Routine course uses movement. Consequential driving consumes main, including the chase contest. No second driver main remains. Passengers use personal budgets and skills. The movement penalty for their relevant fictional check is −20, −10 Slow and zero stationary. Vehicle defense may consume the driver’s reaction. T06 M332,342 instead links passenger timing to driver resolution. Keep personal budgets. See B03 for ordering.
 * **State and obstacles.** Combat L417–430,451 and Travel and Environment L208. Half Hull or lower gives −10, zero ends chase. EQ-111 at 6 of 12 therefore tests 50 from 60 before other modifiers. At zero the stop overrides any further contest. Obstacles use normal feasibility and environmental harm if a collision actually occurs, without automatic damage. T06 M324,330,341 uses separate events. No imported table. Ordinary terrain and meaningful assistance suffice. F19B journey speeds never supply collision classes. GM-08 L497–505 is explicitly historical.
 * **Multiple parties.** T06 M339–340 makes pair and group alternatives explicit. Combat L209–249 and Resolution L104 provide group routing. No finding that pairwise tracking is required. When several pursuers split, which range is shared remains scenario-dependent. Avoid inferring absence from a two-party example.
+
+## Consolidated assessment
+
+The strongest supported inconsistency is the lower endpoint of the collision reference. Two pursuit questions and one optional group question affect reproducibility. These are narrower than a missing vehicle or conflict subsystem. No whole missing core capability established. See [B01–04](Discrepancies.md) for individual evidence, confidence and acceptance tests. [CAND-01](Candidates.md) is the only enhancement under consideration. [INV-01 and INV-02](Investigations.md) remain investigations. [VAL-01 and comparative checks](../10-Verification/Validation.md) separate enumeration from player experience.
+
+[Forty category comparisons](../06-Comparative-Matrix/Coverage.md) supply exact locators for the following inferences. [Limits](../10-Verification/Limitations.md) constrain each claim.
+
+Dimension | Evidence and consequence
+---|---
+Completeness | C08/25/35 already cover accumulated work, escalating attention and depletion. An extended task at 5/6 ends on even one ordinary success, excess discarded by default. A push still costs the interval. An extra clock would duplicate state.
+Internal consistency | C23/36 B01 changes minimum outcomes. B02–04 instead have multiple plausible readings. C31 quality respects the success ceiling even at very low targets.
+Accessibility | C09/13/17 require distinguishing underlying skill, effective attributes and derived initiative. The 49/50 example in Validation is a useful reader check. A negative quotient truncated toward zero gives the wrong slot. No measured learning-time finding.
+Resolution efficiency | C18/24 grouping economizes rolls until multiple targets require contributor accounting. Keep the simple single-target case. CAND-01 trades a possible reroll for bargaining time of unknown length.
+Player agency | C05/14/26 already protect declared intent, stress response and character choices. Fate consequences or Blades bargains do not establish lack of agency. Keep INV-01 confined to awards whose ownership is genuinely open.
+Predictability | C03/07/13 percentage points remain visible until caps. C21 has independent time and capacity constraints. C35 changing headcount changes remaining days even with constant stock. Random consumption would remove a planning signal.
+Flexibility | C19/25/27/34 distinguish task progress, route discovery, travel time and causal world events. Treating an exhausted deadline as loss of all clue routes would conflate those states. Separate consequences preserve alternatives.
+Modularity | C32–33 settlement and faction evidence comes from T07/08/13 independently of thin T06 coverage. C37–40 do not warrant compulsory powers or ancestry systems. Presets govern availability. No stacking of provisional options assumed.
+
+## Internal gate
+
+All forty categories have canonical anchors. Source breadth is partial, especially T01/02 and catalogue-level options. Direct comparisons support the scoped findings above. Interactions checked include helper caps, initiative with pursuit, group action allocation, growth near cap and injury with elapsed time. See Validation for independent calculations. No claim of comprehensive closure or independent verification. Reopen a claim only on a relevant source change, counterexample or new authority.
