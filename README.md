@@ -1,13 +1,7 @@
-# TTRPG mechanical research
+# Blackbox Protocol · final comparative audit
 
-Jay directs research, Atlas advises, Codex executes and Claude independently verifies. Study tabletop procedures for Blackbox capability gaps, Cindrix applicability and reusable cross-genre evidence. All results remain research.
+Start with the [consolidated report](07-Blackbox-Gap-Analysis/Audit.md), [final mechanical gap register](07-Blackbox-Gap-Analysis/Discrepancies.md) and [author decisions](09-Author-Decisions/Decisions.md). [Independent verification](10-Verification/Claude.md) is pending.
 
-Start with [operating rules](AGENTS.md), [progress](00-Governance/Progress.md), [source authority](01-Source-Register/Sources.md) and [coverage](06-Comparative-Matrix/Coverage.md). Read the [Blackbox audit](07-Blackbox-Gap-Analysis/Audit.md), [author queue](09-Author-Decisions/Decisions.md), [limitations](10-Verification/Limitations.md) and [Cindrix opportunities](08-Cindrix-Applicability/Assessment.md). No canonical implementation authorized.
+[Scope](AGENTS.md) · [Sources](01-Source-Register/Sources.md) · [Coverage](06-Comparative-Matrix/Coverage.md) · [Progress](00-Governance/Progress.md)
 
-## Retained Year Zero Engine evidence
-
-
-
-Read the [source map](02-Source-Documents/T06.md), [extraction field key](03-Mechanical-Extraction/Standard.md), [mathematics](04-Mechanical-Extrapolation/T06.md), [interactions](05-Mechanical-Interactions/T06.md) and [preliminary evaluation](06-Comparative-Matrix/T06.md). The pilot gate and standalone handoff are historical only.
-
-[Consolidated Claude handoff](10-Verification/Claude.md) · pending independent review.
+The pre-closure [research checkpoint](https://github.com/Stormchyld2/ttrpg-mechanical-research/tree/9f2c04241e9b5ac292812f2d7e664095f823d67f) preserves the earlier programme. The Year Zero records remain evidence. Prior investigations, candidate material, other systems and foundation applications are historical only. No general follow-up pass is scheduled.

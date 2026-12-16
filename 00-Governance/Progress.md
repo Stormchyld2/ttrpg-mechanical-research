@@ -1,5 +1,10 @@
 # Master research register
 
+D09 · Bounded pass finished at the [report baseline](../07-Blackbox-Gap-Analysis/Audit.md). Opening after D08 0 open, resolved this pass 0, reopened 0, new 1, ending 1, net reduction −1. [B05](../07-Blackbox-Gap-Analysis/Discrepancies.md) is pending Jay's ruling. Claude verification pending. Next use the [handoff](../10-Verification/Claude.md) and record the disposition. No general restart.
+
+## Historical record under earlier scope
+
+
 **Progressive comparison** · Current Blackbox d8d8bcca43debc2bad7f641248793a5676a2751c. Original comparison 491fd45dabf9ecd0da019fdeadd273aafadc5853.
 
 Measure | Evidence-backed status
@@ -15,7 +20,3 @@ Open evidence | [Sixteen localized exclusions](../10-Verification/Limitations.md
 Completed gates | Consolidated gate open. Historical pilot gate superseded.
 Independent review | [Claude handoff](../10-Verification/Claude.md) pending. No independent verdict
 Decisions | D01–08, see [Jay’s register](../09-Author-Decisions/Decisions.md)
-
-## Continue
-
-[Audit](../07-Blackbox-Gap-Analysis/Audit.md) and [validation](../10-Verification/Validation.md) cover B01–04, one candidate, two investigations, VAL-01 and five Cindrix directions. GitHub comparison f9c3029 to f3f4411 showed only Progress, README and Claude handoff changes. No prior finding omitted. Both source retries retained the authority holds. Six T05 actions checked in Audit. Nested procedure pass documented in Audit across all six accessible systems. Ten cells gained direct evidence. Next compare the outstanding matrix questions in Limitations against newly identified direct passages, beginning with C14–19. Seek independent review of the scoped evidence and D08 implementation. Keep T01/02 held until exact files are available.

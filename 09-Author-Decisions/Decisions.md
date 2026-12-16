@@ -24,3 +24,9 @@ D07 Jay’s depth directive retains D03–06 and INV-02 as investigation only. V
 ## D08 · Jay, 2026-12-15
 
 Approved and implemented at Blackbox d8d8bcca43debc2bad7f641248793a5676a2751c. B01 align H-12 to F12B. B02 use available top classes or GM-declared feasible classes, current class for collision. B03 settle once at second commitment with no refund on cancellation. B04 explicitly allow independent per-target eligibility, no membership bonus. These four exceptions leave the mechanical freeze active. All four decisions supersede the pending queue above. CAND-01, INV-01, INV-02 and VAL-01 unchanged.
+
+## D09 · Jay · final comparative directive · effective
+
+Restrict active comparison to T01/T02/T04/T06 and concrete Blackbox closure questions. Supersede earlier expansion and general review instructions. D06 and D08 remain effective. Canonical implementation requires separate authority.
+
+**Pending Jay — [B05](../07-Blackbox-Gap-Analysis/Discrepancies.md).** Decide whether to defer a live fractional-to-whole-day change until both counters clear, or identify the governing owner-approved disposition. No ruling presumed.

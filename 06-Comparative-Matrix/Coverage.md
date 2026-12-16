@@ -1,4 +1,23 @@
-# Comparative coverage at Blackbox 491fd45dabf9ecd0da019fdeadd273aafadc5853
+# Final coverage · D09
+
+Use the [report](../07-Blackbox-Gap-Analysis/Audit.md) baseline. Matrix lines refer to Blackbox **Phase 4 Validation Matrix.md**. Short titles resolve under Rules and Mechanics. Rows reuse accepted verification unless a residual check is specified. [D08 validation](../10-Verification/Validation.md) controls over older comparisons. No claim of coverage by inaccessible sources.
+
+Categories | Matrix lines | Capability and disposition
+---|---|---
+C01, C09–13, C16 | 10–12 | Derived values, creation budgets, profiles, languages, awards and training covered. Attributes 7–16 and Advancement and Training 12–17 link earned changes to character state.
+C02–08 | 9 | Resolution 20–26,65,95,120–125,145–154,172 covers roll limits, outcomes, opposition, help and extended work. D06 retained. See report for modifier order.
+C14, C17–24, C36 | 13–14,19 | Psychology 12–15 uses the highest applicable band while preserving agency. Resolution 104 and Combat 233–255 allow abstract handling. Retain NPC, animal, hazard and movement procedures. Report checks turn budgets and recovery against D08.
+C15, C25–26 | 20–21 | Investigation 12–18 protects essential clues through independent routes and obvious information without a roll. Sustained work uses F19D. Social Interaction 12–14 and Factions and Followers 12–24 distinguish audience, authority and standing.
+C27 | 19,22 | Travel and Environment 269–271 sets the next review so the same exposure need not be charged twice.
+C28–32 | 12,15–18,21 | Time and Actions 50–53 counts overlapping time once. Crafting 12–18 and Property and Facilities 11–27 govern work and prerequisites. Retain inventory and trade controls, including era checks in report.
+C33–34 | 21,23 | Factions and Followers 12,14,20,24 and World Simulation 12–15 retain distinct group and world records. Optional Rules 382 makes regional changes eligible, not automatic. Signal Lost requires four of twelve indicators at most 3 for 14 consecutive days or two essential at most 2 for seven. Dead Zone requires eight at most 2 for 365 days and no expected outside restoration. Recovery need not reverse the era.
+C35, C40 | 15,19,22 | Single-mode scarcity and preset dependencies retained. [B05](../07-Blackbox-Gap-Analysis/Discrepancies.md) isolates the accounting transition.
+C37, C38, C39 | Scope | **Not applicable** to required magic, psychic powers or playable fantasy species. Game Foundations 14–17 and Optional Rules 12–14 establish the human baseline. Optional anomalies confer no general requirement. Animal NPCs remain C24.
+
+The historical grid uses the earlier comparison commit where indicated. Its 320 cells and outside systems have no bearing on this gate.
+
+## Historical record under earlier scope
+
 
 Read across by capability. L means authority hold. ? means insufficient comparative evidence, sometimes with an adjacent locator. Other entries are partial documented examples only (T06 P retains the pilot designation). The last column is inferred for the named capability across supported examples only. No absence or whole-category closure inferred. [Versions](../01-Source-Register/Sources.md) · [Exceptions](../10-Verification/Limitations.md) · [Audit](../07-Blackbox-Gap-Analysis/Audit.md).
 

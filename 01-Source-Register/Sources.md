@@ -1,5 +1,12 @@
 # Source qualification register
 
+**D09 boundary.** Use only the following four entries. Earlier qualifications for T05/T07/T08/T13 are archived. The source entries below retain publisher, licensing and access evidence.
+
+- T01 BRP ORC held. The resource resolved to the April 2020 OGL SRD. The UGE ORC notice does not authenticate that file as the requested ORC reference.
+- T02 Mythras Imperative held. The publisher lists TDMORC002-PDF under ORC. No authenticated versioned SRD file established. Neither held source contributes a conclusion.
+- T04 English SRD 5.2.1, 364 PDF pages, checked SHA-256 `8974902d109d6e63672d7c490bde9ccf052410503d9cfa768237154fbc5e3d87`.
+- T06 Year Zero Engine Standard Reference Document v1.0 (2023), 45 PDF pages, checked SHA-256 `5bd19db54f41631344b4e46adb1c7610794fbd80315b9c635111318453cf777a`. M references resolve through the [existing extraction](../03-Mechanical-Extraction/T06-M001.md) and [page anchors](../02-Source-Documents/T06.md).
+
 Qualified means authenticated and suitable for analysis within the stated boundary. No permission to republish a book or site is implied. Unknown dates, revision numbers, coverage outside a named scope and rights not specified below remain undetermined. Links are evidence locators.
 
 ## T06 · Qualified for research

@@ -1,4 +1,24 @@
-# Supported discrepancies
+# Final mechanical gap register
+
+Only open item under D09. [Current canonical baseline](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/tree/d8d8bcca43debc2bad7f641248793a5676a2751c). Paths below are under Rules and Mechanics unless identified otherwise.
+
+## B05 · C35/C40 · E missing transition dependency · P3 bounded clarification
+
+**Open for Jay.** Applies to Core, Signal Lost and Dead Zone whenever play moves from Advanced or Simulation fractional deprivation to Standard whole-day accounting during an active shortage. Same issue for a compatible Custom change across these methods. No problem demonstrated in either unchanged mode.
+
+**Documented authority.** [Optional Rules L69–71](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/d8d8bcca43debc2bad7f641248793a5676a2751c/Rules%20and%20Mechanics/Optional%20Rules.md#L69-L71), L280, [L296–300](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/d8d8bcca43debc2bad7f641248793a5676a2751c/Rules%20and%20Mechanics/Optional%20Rules.md#L296-L300), L489 and L497 allow boundary changes with review, require continuity and reserve missing conversion rules for owner-approved adjudication. GM authority to establish unknown history does not settle a known fraction. [Survival L755–770](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/d8d8bcca43debc2bad7f641248793a5676a2751c/Rules%20and%20Mechanics/Survival.md#L755-L770) defines the two methods, consequences and protected stamina. Game Master/Game Master Rules L261 requires integer Standard ticks. F28 Reconciliation Record L147,150,165 preserves history. Characters/Character Sheets L150 provides recording space. Neither recording nor retaining the old value supplies a new integer opening balance.
+
+**Reproduction and impact.** Starting clear, one completely missed water day and one half-supplied day under Advanced produce 1.5 water shortage and 5 + 3 protected stamina loss, assuming sufficient stamina. Food stays supplied. At an agreed boundary the group wants Standard. Rounding up to two immediately imposes the physical penalty and HP recovery lock without a new exposure. Rounding down discards half a day. Retrospective Standard scoring would count the half-supplied day as supplied despite the recorded fractional charge. Keeping 1.5 directly violates the integer record. The group can keep playing in its old mode. It cannot execute this specific handover consistently from the cited procedures alone. No claim of a blocker for ordinary survival play.
+
+**External context.** T04 SRD 5.2.1 pp181,185, Dehydration and Malnutrition, and T06 v1.0 p25 lines 58–64 (M315) separate shortage from recovery. Neither is authority for converting Blackbox counters. This finding follows from the internal F28/F20 dependency. Phase 2 Execution Record L79–80 and Migration Register L2064 cover ordinary accounting, not this change of representation. PP-003/004 and D06 remain settled.
+
+**Proposed ruling.** Jay to confirm whether to defer the accounting switch until both counters clear under the original procedure. Retain the existing method for that episode, including its charges and recovery. Carry outstanding stamina loss forward without a refund. This avoids a new conversion formula and leaves existing thresholds intact. If the existing owner reservation intentionally bars live conversion, an explicit ruling to that effect with a cited controlling rule can dispose of the issue. No automatic conversion is authorized here.
+
+**Acceptance.** With the example above, two readers must identify the same applicable method, balance, protected loss and next review without recharging the past. Under the suggested deferral, six fully supplied days reduce 1.5 to zero in quarter steps. The next Standard review starts clear. Clearing the balance permits ordinary recovery without granting automatic stamina. Also verify an already clear character and a second uncleared category. Recheck F20/F28 and the tracker only.
+
+## Resolved history
+
+B01–B04 remain closed by D08 and [targeted verification](../10-Verification/Validation.md#d08-implementation-checks). The original [B02–04 evidence](Ambiguities.md) and B01 below retain their original baseline. All earlier pending labels are historical.
 
 **D08 · Resolved at [Blackbox d8d8bcca43debc2bad7f641248793a5676a2751c](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/d8d8bcca43debc2bad7f641248793a5676a2751c).** Jay approved B01–04 on 2026-12-15. [Verification](../10-Verification/Validation.md#d08-implementation-checks) supersedes historical pending labels below. Original evidence and line references remain pinned to 491fd45dabf9ecd0da019fdeadd273aafadc5853.
 

@@ -1,4 +1,48 @@
-# Blackbox comparative audit
+# Final Blackbox comparative audit · D09
+
+**Recommend conditional closure.** The bounded comparison is finished. No P1 or P2 deficiency demonstrated. No earlier admitted finding remains unresolved. One new P3 needs a decision before unconditional closure. No canonical edits made.
+
+## Authority and limits
+
+- [Stormchyld2/Blackbox-Protocol-Tabletop](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/tree/d8d8bcca43debc2bad7f641248793a5676a2751c) `d8d8bcca43debc2bad7f641248793a5676a2751c` matches D08. Short titles below are Markdown files in Rules and Mechanics, numbers are lines. Named project records are at root.
+- [Stormchyld2/ttrpg-foundations](https://github.com/Stormchyld2/ttrpg-foundations/tree/a168fa41e7411dcd16b4198921a06371c3d9d758) `a168fa41e7411dcd16b4198921a06371c3d9d758`, AGENTS §5, and Blackbox AGENTS 436–498 control reuse and stopping.
+- [Stormchyld2/ttrpg-mechanical-research](https://github.com/Stormchyld2/ttrpg-mechanical-research/tree/9f2c04241e9b5ac292812f2d7e664095f823d67f) prior evidence `9f2c04241e9b5ac292812f2d7e664095f823d67f`. [Claude handoff](../10-Verification/Claude.md) pins the final evidence commit.
+- [Source qualifications](../01-Source-Register/Sources.md) support T04 D&D English SRD 5.2.1 and T06 Year Zero Engine Standard Reference Document v1.0 (2023). T01 lacked an authenticated BRP ORC reference and T02 lacked a verified Mythras Imperative revision. Neither contributed evidence. No substitutions. [T06 limitations](../10-Verification/Limitations.md) remain local. No conclusion depends on solving an external ambiguity.
+
+## Accepted coverage
+
+[Forty-category checklist](../06-Comparative-Matrix/Coverage.md) maps the prior evidence and exclusions. Phase 4 Validation Matrix 31–41 and Phase 5 Final Readiness Record 9–20 leave no inherited phase finding to reproduce. Mechanical Rules Freeze Record 66–70 and [D08 checks](../10-Verification/Validation.md#d08-implementation-checks) support retaining B01–04 as resolved. No contrary evidence emerged. Keep held construction prices, property financing and historical production dates outside required play. Human calibration under F36 remains separate from this desk review.
+
+## Residual gameplay checks
+
+**Difficulty and help.** T04 pp6–8,182–183 and T06 M45–50 prompted checking whether assistance bypasses limits. Resolution 20–26,65,95,120–125,145–154,172 separates feasibility, impairment, distinct bonuses, difficulty and final bounds. For a feasible base 60 with a valid +10, qualifying combined impairment −40 and difficulty −10, Standard gives 60 + 10 − 30 − 10 = 30. Advanced gives 20. The limit applies to impairment alone. At raw −60 check infeasibility first. Assistance gives no free extended interval. Retain D06.
+
+**Changing initiative.** T04 p13 Initiative and T06 p16 lines 10–20,42–49 (M125, M129) address order and action availability. Attributes 16 and Time and Actions 21,24–32,59 keep the encounter die as the +3 expires and Initiative drops from 60 to 58. IM falls from +1 to 0. A new tie uses PER and then simultaneous handling or GM adjudication. Already spent main actions and reactions remain spent. No additional slot follows from the change. Ordinary sequencing discretion remains under Game Foundations 32.
+
+**Zero HP and care.** T04 p18 stabilization and p184 Incapacitated, T06 pp21–22 M136–138, M146. Combat 344–352 allows an awake stable character limited perception and speech. Awareness grants no ordinary action, including Defend (Time and Actions 79–100). Do not extend unconscious helplessness to every stable character. Injuries and Recovery 17,23,170–176 separates stopping deterioration from regaining HP or consciousness. An ordinary failed attempt spends the main action and supplies. Critical failure adds a box even when depletion occurred this round and no scheduled tick is due. At the limit use Character Creation 523–529 with the previously selected mortality setting (Optional Rules 686–702). Gentle or No Death is a separate choice from era.
+
+**Supply dependency across eras.** The same care attempt consumes EQ056 once. EQ055 daily care does not replace it. Inventory/Core Inventory 2388 (SKU-EQ-056), Inventory/Signal Lost Inventory 163 and Inventory/Dead Zone Inventory 2846 locate the resource. Economics and Trade 19–27 distinguishes Core pricing, Signal Lost tender and access, and Dead Zone finite salvage, condition and exchange value. A listing guarantees no stock. Acquisition and expenditure are separate events. No missing era procedure demonstrated.
+
+**Supply streaks and mode changes.** T04 pp181,185 and T06 M315 prompted a recovery check. Agriculture 55–59 explicitly defers to F20. Survival 30,768, Optional Rules 296 and Migration Register 2064 require four consecutive fully supplied days to remove one Standard tick. Half a ration avoids a new tick but does not qualify for that streak. No contradiction. The separate problem arises when the group changes accounting precision during deprivation.
+
+## Disposition and decision
+
+[B05 · P3](Discrepancies.md) is the sole recommendation. A known 1.5-day shortage cannot be entered unchanged on an integer tracker. Rounding up crosses a consequence threshold. Ask Jay to retain the old method until both counters clear or document the controlling owner ruling. The reservation of authority is explicit. Only the missing handover result is at issue. Continue unchanged play in any era.
+
+Do not duplicate PP-003/004 or B01–04. Different initiative models, success benefits (INV-01), failure alternatives (CAND-01) and provisional hide choices (INV-02, Optional Rules 159) establish no required missing procedure. No enhancement list carries forward.
+
+## Five-question gate
+
+Question | Result and basis
+---|---
+Coverage | Supported within scope by the checklist and accepted phase evidence. Held sources limit external corroboration.
+Depth | Qualified. Both shortage methods define charges and recovery. The live handover lacks a determinate balance.
+Executability | Established for the traced ordinary procedures. B05 needs owner disposition before that specific switch.
+Integration | Conditional on B05 across presets. No separate era failure in the traced dependencies.
+Evidence | Canonical references and a reproducible threshold example support the bounded conclusion. Independent verification pending.
+
+Submit [D09](../09-Author-Decisions/Decisions.md) to Jay and the pinned evidence to Claude. If correction is authorized separately, verify only B05 and its affected dependencies. Close after supported disposition, targeted verification where needed and independent concurrence. No further general cycle.
+
 
 **D08 · Resolved at [Blackbox d8d8bcca43debc2bad7f641248793a5676a2751c](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/d8d8bcca43debc2bad7f641248793a5676a2751c).** Jay approved B01–04 on 2026-12-15. [Verification](../10-Verification/Validation.md#d08-implementation-checks) supersedes historical pending labels below. Original evidence and line references remain pinned to 491fd45dabf9ecd0da019fdeadd273aafadc5853.
 
