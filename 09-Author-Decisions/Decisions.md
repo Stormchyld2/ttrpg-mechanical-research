@@ -34,3 +34,5 @@ The D09 deferral question was decided under D10.
 ## D10 · Jay · final mechanical remediation and closure · approved
 
 Jay approved [B05](../07-Blackbox-Gap-Analysis/Discrepancies.md), the T01 and T02 access limitations, completion without more external research and targeted implementation. Keep fractional accounting for both categories until both clear. Preserve stamina history, allow unrelated transitions and apply in all three eras. No outstanding author decision. Formal closure requires independent Claude verification. Preserve downstream playtesting without gating this audit on it.
+
+**D10 outcome · 2026-12-15.** Independent verification by Claude accepted the bounded conclusions and closed B05 and the final comparative audit under Jay's authorization of 2026-12-15. See [verdict](../10-Verification/Claude.md). No outstanding author decision. Canonical freeze stays active and F36 human playtesting stays downstream. Next production stage: Quick Start preparation (not begun).

@@ -1,6 +1,6 @@
 # Final Blackbox comparative audit · D10
 
-**Internal checks pass. Formal closure pending Claude.** No P1 or P2. B05 is the sole P3 awaiting independent verification. Jay approved the correction and source limits. No remaining author question.
+**Closed 2026-12-15 after independent verification by Claude ([verdict](../10-Verification/Claude.md)).** No P1, P2 or P3. B05 was the sole P3 and is closed. Jay approved the correction and source limits. No remaining author question.
 
 ## Authority and limits
 
@@ -37,11 +37,11 @@ Do not duplicate PP-003/004 or B01–04. Different initiative models, success be
 
 Question | Result and basis
 ---|---
-Coverage | Supported within scope by the checklist and accepted phase evidence. Held sources limit external corroboration.
-Depth | Internal pass. B05 defines both balances, the review boundary, new shortages, repeated changes and protected loss.
-Executability | Internal pass. GM-09 and the character record distinguish active and pending methods. The 1.5-day example clears after six fully supplied days.
-Integration | Internal pass. F20 and F28 agree across all three eras. No duplicate charging or early threshold from a switch.
-Evidence | Canonical references and a reproducible threshold example support the bounded conclusion. Independent verification pending.
+Coverage | Supported within scope by the checklist and accepted phase evidence. Held sources limit external corroboration. Verified 2026-12-15.
+Depth | Pass (internal, independently verified 2026-12-15). B05 defines both balances, the review boundary, new shortages, repeated changes and protected loss.
+Executability | Pass (internal, independently verified 2026-12-15). GM-09 and the character record distinguish active and pending methods. The 1.5-day example clears after six fully supplied days.
+Integration | Pass (internal, independently verified 2026-12-15). F20 and F28 agree across all three eras. No duplicate charging or early threshold from a switch.
+Evidence | Canonical references and a reproducible threshold example support the bounded conclusion. Independently verified 2026-12-15.
 
 [D10](../09-Author-Decisions/Decisions.md) authorizes closure after [independent verification](../10-Verification/Claude.md). Record the verdict in both repositories before closing. No further general cycle.
 

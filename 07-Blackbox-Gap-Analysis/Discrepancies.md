@@ -1,10 +1,10 @@
 # Final mechanical gap register
 
-D10 · Only B05 awaits independent verification. [Pre-correction baseline](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/tree/d8d8bcca43debc2bad7f641248793a5676a2751c). Paths below are under Rules and Mechanics unless identified otherwise.
+D10 · B05 closed after independent verification on 2026-12-15. No open finding. [Pre-correction baseline](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/tree/d8d8bcca43debc2bad7f641248793a5676a2751c). Paths below are under Rules and Mechanics unless identified otherwise.
 
-## B05 · C35/C40 · E missing transition dependency · P3 bounded clarification
+## B05 · C35/C40 · E missing transition dependency · P3 bounded clarification · CLOSED 2026-12-15
 
-**Approved and implemented, formal closure pending Claude.** Core, Signal Lost and Dead Zone. Applies to Advanced or Simulation entering Standard. No new Custom conversion authorized. The following evidence describes the original gap.
+**Approved, implemented and independently verified (Claude, 2026-12-15, [verdict](../10-Verification/Claude.md)). Closed.** Core, Signal Lost and Dead Zone. Applies to Advanced or Simulation entering Standard. No new Custom conversion authorized. The following evidence describes the original gap.
 
 **Documented authority.** [Optional Rules L69–71](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/d8d8bcca43debc2bad7f641248793a5676a2751c/Rules%20and%20Mechanics/Optional%20Rules.md#L69-L71), L280, [L296–300](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/d8d8bcca43debc2bad7f641248793a5676a2751c/Rules%20and%20Mechanics/Optional%20Rules.md#L296-L300), L489 and L497 allow boundary changes with review, require continuity and reserve missing conversion rules for owner-approved adjudication. GM authority to establish unknown history does not settle a known fraction. [Survival L755–770](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/d8d8bcca43debc2bad7f641248793a5676a2751c/Rules%20and%20Mechanics/Survival.md#L755-L770) defines the two methods, consequences and protected stamina. Game Master/Game Master Rules L261 requires integer Standard ticks. F28 Reconciliation Record L147,150,165 preserves history. Characters/Character Sheets L150 provides recording space. Neither recording nor retaining the old value supplies a new integer opening balance.
 

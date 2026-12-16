@@ -1,6 +1,6 @@
 # Master research register
 
-D10 · Opening 1 P3, implemented 1, formally resolved 0, new 0, reopened 0, ending 1 awaiting independent verification, net reduction 0. No P1 or P2. [B05 evidence](../07-Blackbox-Gap-Analysis/Discrepancies.md) passes internal checks. Jay accepted source limitations. Next obtain the [bounded Claude verdict](../10-Verification/Claude.md) and reconcile closure in both repositories. No general restart.
+D10 · Opening 1 P3, implemented 1, formally resolved 1 (2026-12-15, independent verification by Claude), new 0, reopened 0, ending 0, net reduction 1. No P1, P2 or P3. Final comparative audit closed. [Verdict](../10-Verification/Claude.md). No general restart.
 
 ## Historical record under earlier scope
 
@@ -18,5 +18,5 @@ Extrapolation | [27 shared X analyses](../04-Mechanical-Extrapolation/T06.md), n
 Interactions | [48 I records](../05-Mechanical-Interactions/T06.md)
 Open evidence | [Sixteen localized exclusions](../10-Verification/Limitations.md) plus source access limits. B01 documentation inconsistency and three procedural ambiguities B02–04. All four resolved under D08. See Validation for implementation checks.
 Completed gates | Consolidated gate open. Historical pilot gate superseded.
-Independent review | [Claude handoff](../10-Verification/Claude.md) pending. No independent verdict
+Independent review | [Claude verdict](../10-Verification/Claude.md) recorded 2026-12-15: close
 Decisions | D01–08, see [Jay’s register](../09-Author-Decisions/Decisions.md)
