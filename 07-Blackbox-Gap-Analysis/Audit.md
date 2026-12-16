@@ -1,8 +1,10 @@
-# Final Blackbox comparative audit · D09
+# Final Blackbox comparative audit · D10
 
-**Recommend conditional closure.** The bounded comparison is finished. No P1 or P2 deficiency demonstrated. No earlier admitted finding remains unresolved. One new P3 needs a decision before unconditional closure. No canonical edits made.
+**Internal checks pass. Formal closure pending Claude.** No P1 or P2. B05 is the sole P3 awaiting independent verification. Jay approved the correction and source limits. No remaining author question.
 
 ## Authority and limits
+
+Current canonical revision 2026-12-16 at `b0f2767c1c0882131a16fe7da707f3de6417066b`. [GM-09 B05](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/b0f2767c1c0882131a16fe7da707f3de6417066b/Rules%20and%20Mechanics/Survival.md#b05) and [targeted validation](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/b0f2767c1c0882131a16fe7da707f3de6417066b/Phase%204%20Validation%20Matrix.md#b05-targeted-validation) supersede the original handover gap. The following earlier pins establish comparative provenance.
 
 - [Stormchyld2/Blackbox-Protocol-Tabletop](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/tree/d8d8bcca43debc2bad7f641248793a5676a2751c) `d8d8bcca43debc2bad7f641248793a5676a2751c` matches D08. Short titles below are Markdown files in Rules and Mechanics, numbers are lines. Named project records are at root.
 - [Stormchyld2/ttrpg-foundations](https://github.com/Stormchyld2/ttrpg-foundations/tree/a168fa41e7411dcd16b4198921a06371c3d9d758) `a168fa41e7411dcd16b4198921a06371c3d9d758`, AGENTS §5, and Blackbox AGENTS 436–498 control reuse and stopping.
@@ -23,11 +25,11 @@
 
 **Supply dependency across eras.** The same care attempt consumes EQ056 once. EQ055 daily care does not replace it. Inventory/Core Inventory 2388 (SKU-EQ-056), Inventory/Signal Lost Inventory 163 and Inventory/Dead Zone Inventory 2846 locate the resource. Economics and Trade 19–27 distinguishes Core pricing, Signal Lost tender and access, and Dead Zone finite salvage, condition and exchange value. A listing guarantees no stock. Acquisition and expenditure are separate events. No missing era procedure demonstrated.
 
-**Supply streaks and mode changes.** T04 pp181,185 and T06 M315 prompted a recovery check. Agriculture 55–59 explicitly defers to F20. Survival 30,768, Optional Rules 296 and Migration Register 2064 require four consecutive fully supplied days to remove one Standard tick. Half a ration avoids a new tick but does not qualify for that streak. No contradiction. The separate problem arises when the group changes accounting precision during deprivation.
+**Supply streaks and mode changes.** T04 pp181,185 and T06 M315 prompted a recovery check. Agriculture 55–59 explicitly defers to F20. Survival 30,768, Optional Rules 296 and Migration Register 2064 require four consecutive fully supplied days to remove one Standard tick. Half a ration avoids a new tick but does not qualify for that streak. No contradiction. D10 addresses the previously separate problem of changing accounting precision during deprivation.
 
-## Disposition and decision
+## Disposition
 
-[B05 · P3](Discrepancies.md) is the sole recommendation. A known 1.5-day shortage cannot be entered unchanged on an integer tracker. Rounding up crosses a consequence threshold. Ask Jay to retain the old method until both counters clear or document the controlling owner ruling. The reservation of authority is explicit. Only the missing handover result is at issue. Continue unchanged play in any era.
+[B05 · P3](Discrepancies.md) now preserves the fractional episode through the last clearing review. Standard begins with clear counters and no reused days. An eligible recovery event is still required for stamina. No change to unrelated rules or earlier findings.
 
 Do not duplicate PP-003/004 or B01–04. Different initiative models, success benefits (INV-01), failure alternatives (CAND-01) and provisional hide choices (INV-02, Optional Rules 159) establish no required missing procedure. No enhancement list carries forward.
 
@@ -36,12 +38,12 @@ Do not duplicate PP-003/004 or B01–04. Different initiative models, success be
 Question | Result and basis
 ---|---
 Coverage | Supported within scope by the checklist and accepted phase evidence. Held sources limit external corroboration.
-Depth | Qualified. Both shortage methods define charges and recovery. The live handover lacks a determinate balance.
-Executability | Established for the traced ordinary procedures. B05 needs owner disposition before that specific switch.
-Integration | Conditional on B05 across presets. No separate era failure in the traced dependencies.
+Depth | Internal pass. B05 defines both balances, the review boundary, new shortages, repeated changes and protected loss.
+Executability | Internal pass. GM-09 and the character record distinguish active and pending methods. The 1.5-day example clears after six fully supplied days.
+Integration | Internal pass. F20 and F28 agree across all three eras. No duplicate charging or early threshold from a switch.
 Evidence | Canonical references and a reproducible threshold example support the bounded conclusion. Independent verification pending.
 
-Submit [D09](../09-Author-Decisions/Decisions.md) to Jay and the pinned evidence to Claude. If correction is authorized separately, verify only B05 and its affected dependencies. Close after supported disposition, targeted verification where needed and independent concurrence. No further general cycle.
+[D10](../09-Author-Decisions/Decisions.md) authorizes closure after [independent verification](../10-Verification/Claude.md). Record the verdict in both repositories before closing. No further general cycle.
 
 
 **D08 · Resolved at [Blackbox d8d8bcca43debc2bad7f641248793a5676a2751c](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/d8d8bcca43debc2bad7f641248793a5676a2751c).** Jay approved B01–04 on 2026-12-15. [Verification](../10-Verification/Validation.md#d08-implementation-checks) supersedes historical pending labels below. Original evidence and line references remain pinned to 491fd45dabf9ecd0da019fdeadd273aafadc5853.

@@ -29,4 +29,8 @@ Approved and implemented at Blackbox d8d8bcca43debc2bad7f641248793a5676a2751c. B
 
 Restrict active comparison to T01/T02/T04/T06 and concrete Blackbox closure questions. Supersede earlier expansion and general review instructions. D06 and D08 remain effective. Canonical implementation requires separate authority.
 
-**Pending Jay — [B05](../07-Blackbox-Gap-Analysis/Discrepancies.md).** Decide whether to defer a live fractional-to-whole-day change until both counters clear, or identify the governing owner-approved disposition. No ruling presumed.
+The D09 deferral question was decided under D10.
+
+## D10 · Jay · final mechanical remediation and closure · approved
+
+Jay approved [B05](../07-Blackbox-Gap-Analysis/Discrepancies.md), the T01 and T02 access limitations, completion without more external research and targeted implementation. Keep fractional accounting for both categories until both clear. Preserve stamina history, allow unrelated transitions and apply in all three eras. No outstanding author decision. Formal closure requires independent Claude verification. Preserve downstream playtesting without gating this audit on it.

@@ -1,6 +1,6 @@
 # Source qualification register
 
-**D09 boundary.** Use only the following four entries. Earlier qualifications for T05/T07/T08/T13 are archived. The source entries below retain publisher, licensing and access evidence.
+**D10.** Jay accepted both holds and completion without further external research. Use only the following four entries. Earlier qualifications for T05/T07/T08/T13 are archived. The source entries below retain publisher, licensing and access evidence.
 
 - T01 BRP ORC held. The resource resolved to the April 2020 OGL SRD. The UGE ORC notice does not authenticate that file as the requested ORC reference.
 - T02 Mythras Imperative held. The publisher lists TDMORC002-PDF under ORC. No authenticated versioned SRD file established. Neither held source contributes a conclusion.

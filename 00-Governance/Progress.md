@@ -1,6 +1,6 @@
 # Master research register
 
-D09 · Bounded pass finished at the [report baseline](../07-Blackbox-Gap-Analysis/Audit.md). Opening after D08 0 open, resolved this pass 0, reopened 0, new 1, ending 1, net reduction −1. [B05](../07-Blackbox-Gap-Analysis/Discrepancies.md) is pending Jay's ruling. Claude verification pending. Next use the [handoff](../10-Verification/Claude.md) and record the disposition. No general restart.
+D10 · Opening 1 P3, implemented 1, formally resolved 0, new 0, reopened 0, ending 1 awaiting independent verification, net reduction 0. No P1 or P2. [B05 evidence](../07-Blackbox-Gap-Analysis/Discrepancies.md) passes internal checks. Jay accepted source limitations. Next obtain the [bounded Claude verdict](../10-Verification/Claude.md) and reconcile closure in both repositories. No general restart.
 
 ## Historical record under earlier scope
 

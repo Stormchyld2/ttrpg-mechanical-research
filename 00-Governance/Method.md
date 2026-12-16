@@ -1,6 +1,6 @@
 # Closure method
 
-Use the final directive §§5–11 and 16. Check the baseline delta first. Reuse accepted canonical, remediation and comparison evidence. For a residual gameplay question, identify the existing procedure, exception, GM discretion and era or preset restriction. Stop once adequate coverage is established. Never infer game-wide absence from an SRD. Source access limitations constrain corroboration only.
+D10 controls formal closure. Require an actual bounded Claude verdict before closing B05 or the audit. Use the final comparative directive §§5–11 and 16. Check the baseline delta first. Reuse accepted canonical, remediation and comparison evidence. For a residual gameplay question, identify the existing procedure, exception, GM discretion and era or preset restriction. Stop once adequate coverage is established. Never infer game-wide absence from an SRD. Source access limitations constrain corroboration only.
 
 Admit only A missing required capability, B incomplete procedure, C contradictory result, D material edge beyond authorized adjudication, E missing dependency or F era failure. Require a reproducible consequence, canonical locator, applicable external locator, affected eras and dependencies, owner decision, recommended resolution, acceptance test and status. Use P1 for a blocked required procedure, P2 for material impairment and P3 for bounded clarification. Preserve IDs. No enhancements or scores. Distinguish documented rules from derived consequences and proposed rulings.
 

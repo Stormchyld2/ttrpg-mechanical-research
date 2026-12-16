@@ -11,7 +11,7 @@ C15, C25–26 | 20–21 | Investigation 12–18 protects essential clues through
 C27 | 19,22 | Travel and Environment 269–271 sets the next review so the same exposure need not be charged twice.
 C28–32 | 12,15–18,21 | Time and Actions 50–53 counts overlapping time once. Crafting 12–18 and Property and Facilities 11–27 govern work and prerequisites. Retain inventory and trade controls, including era checks in report.
 C33–34 | 21,23 | Factions and Followers 12,14,20,24 and World Simulation 12–15 retain distinct group and world records. Optional Rules 382 makes regional changes eligible, not automatic. Signal Lost requires four of twelve indicators at most 3 for 14 consecutive days or two essential at most 2 for seven. Dead Zone requires eight at most 2 for 365 days and no expected outside restoration. Recovery need not reverse the era.
-C35, C40 | 15,19,22 | Single-mode scarcity and preset dependencies retained. [B05](../07-Blackbox-Gap-Analysis/Discrepancies.md) isolates the accounting transition.
+C35, C40 | 15,19,22 | Single-mode scarcity and preset dependencies retained. [B05](../07-Blackbox-Gap-Analysis/Discrepancies.md) implemented under D10. See [targeted validation](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/b0f2767c1c0882131a16fe7da707f3de6417066b/Phase%204%20Validation%20Matrix.md#b05-targeted-validation).
 C37, C38, C39 | Scope | **Not applicable** to required magic, psychic powers or playable fantasy species. Game Foundations 14–17 and Optional Rules 12–14 establish the human baseline. Optional anomalies confer no general requirement. Animal NPCs remain C24.
 
 The historical grid uses the earlier comparison commit where indicated. Its 320 cells and outside systems have no bearing on this gate.
